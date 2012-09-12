@@ -1,4 +1,6 @@
-## This wiki explains some of the core functionality and system procedures for the Codia platform.
+## Summary
+
+This wiki explains some of the core functionality and system procedures for the Codia platform.
 
 **Basic:**
 
