@@ -42,7 +42,7 @@ Sets the content of the editor
 
 **set_highlight_line**
 
-   editor.set_highlight_line({True/False},{instance})
+    editor.set_highlight_line({True/False},{instance})
 
 Sets wether or not current line should be highlighted
 
