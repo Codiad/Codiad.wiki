@@ -1,6 +1,6 @@
 ## Summary
 
-The Codiad platform is built as a core system built by combining specifically tasked components. The structure includes `data`, a `workspace` and `components`.
+The Codiad platform is built as a core system built by combining specifically tasked components. The structure includes `data`, a `workspace` and `components`. The main `js` and `css` directories house the globally available functions and style definitions for the system.
 
 ### Data
 
@@ -13,3 +13,5 @@ The `workspace` directory houses all projects and their files. The `filemanager`
 ### Components
 
 Every action performed on the system utilizes one or more of the components. Components are housed in the `components` directory and loaded into the system at run-time via the `components/load.json` file which looks specifically for a `init.js` and `screen.css` file. All other scripts should be loaded by the `init.js` file via the global function `$.loadScript()' (see `/js/system.js`).
+
+Any server side functions are handled by a `controller.php` file which interfaces with the `class.{component}.php` file to handle processing. 
