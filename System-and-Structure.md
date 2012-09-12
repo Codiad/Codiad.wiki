@@ -1,0 +1,15 @@
+## Summary
+
+The Codiad platform is built as a core system built by combining specifically tasked components. The structure includes `data`, a `workspace` and `components`.
+
+### Data
+
+System data is stored in JSON formatted PHP files which are read and written to via the `common.php` file's JSON function (`getJSON` and `saveJSON`). This method protects the files from being publicly accessible through the browser.
+
+### Workspace
+
+The `workspace` directory houses all projects and their files. The `filemanager` component acts upon these files via pathing to the root of the project.
+
+### Components
+
+Every action performed on the system utilizes one or more of the components. Components are housed in the `components' directory and loaded into the system at run-time via the `components/load.json` file which looks specifically for a `init.js` and `screen.css` file. All other scripts should be loaded by the `init.js` file via the global function `$.loadScript()' (see `/js/system.js`).
