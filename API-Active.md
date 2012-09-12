@@ -42,7 +42,7 @@ Focuses the editor based on the path supplied
 
 **mark_changed**
 
-   active.mark_changed()
+    active.mark_changed()
 
 Listener called by the `editor` instance which watches for changes to the file content in the editor
 
