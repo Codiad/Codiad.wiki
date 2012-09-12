@@ -1,6 +1,6 @@
 ## Summary:
 
-Manages the instantiation of editor objects (Ace Editor)
+Manages the instantiation and events for the editor objects (Ace Editor)
 
 ## Methods:
 
