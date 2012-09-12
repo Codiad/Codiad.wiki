@@ -42,7 +42,7 @@ Returns the name of the file/directory without the full path
 
 **get_extension**
 
-   filemanager.get_extension({path})
+    filemanager.get_extension({path})
 
 Returns the extension of a file
 
