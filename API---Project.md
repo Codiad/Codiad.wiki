@@ -16,19 +16,19 @@ Accesses the users session and loads currently active project
 
 Opens project based on path (from workspace/)
 
-** list **
+**list**
 
     project.list()
 
 Opens project manager dialog and lists all projects
 
-** create **
+**create**
 
     project.create()
 
 Opens the New Project dialog and handles response
 
-** delete **
+**delete**
 
     project.delete({name},{path})
 
