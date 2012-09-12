@@ -4,23 +4,23 @@ This wiki explains some of the core functionality and system procedures for the 
 
 **Basic:**
 
-[Installation](https://github.com/Fluidbyte/Codiad/wiki/Installation)
+[Installation](https://github.com/Fluidbyte/Codiad/wiki/Installation) - Getting the system installed and running
 
 **System Information:**
 
-[System & Structure](https://github.com/Fluidbyte/Codiad/wiki/System-and-Structure)
+[System & Structure](https://github.com/Fluidbyte/Codiad/wiki/System-and-Structure) - The structure of the system
 
 **API & System Interface**
 
-[Users](https://github.com/Fluidbyte/Codiad/wiki/API-User)
+[Users](https://github.com/Fluidbyte/Codiad/wiki/API-User) - Working with the `user` object
 
-[Projects](https://github.com/Fluidbyte/Codiad/wiki/API---Project)
+[Projects](https://github.com/Fluidbyte/Codiad/wiki/API---Project) - Working with the `project` object
 
-[File Manager](https://github.com/Fluidbyte/Codiad/wiki/API-Filemanager)
+[File Manager](https://github.com/Fluidbyte/Codiad/wiki/API-Filemanager) - Working with the `filemanager` object
 
-[Editor](https://github.com/Fluidbyte/Codiad/wiki/API-Editor)
+[Editor](https://github.com/Fluidbyte/Codiad/wiki/API-Editor) - Working with the `editor` object
 
-[Active Files](https://github.com/Fluidbyte/Codiad/wiki/API-Active)
+[Active Files](https://github.com/Fluidbyte/Codiad/wiki/API-Active) - Working with the `active` object
 
 
 
