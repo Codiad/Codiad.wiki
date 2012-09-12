@@ -1,6 +1,6 @@
 ## Summary:
 
-The `project` object controls all aspects of projects on the system
+Projects are the core containers for all files and folders and are created at the root level of the `workspace` directory. The `project` object is used to interact with the projects on the system.
 
 ## Methods:
 
