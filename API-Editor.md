@@ -81,3 +81,15 @@ Runs Ace Editor's resize function against the editor
     editor.change_listener({instance})
 
 Activates the event listener tied to `active.mark_change()`
+
+**get_selected_text**
+
+    editor.get_selected_text({id})
+
+Returns highlighted text of editor with ID provided
+
+**insert_text**
+
+    editor.insert_text({id},{string})
+
+Inserts string into editor with ID provided
