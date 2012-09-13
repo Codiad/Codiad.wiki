@@ -75,3 +75,15 @@ Applies the `resize` method to all active editors (window resize, initial load)
     active.open_in_browser()
 
 Opens the active file in a new browser window
+
+**get_selected_text**
+
+    active.get_selected_text()
+
+Returns highlighted text in active editor
+
+**insert_text**
+
+    active.insert_text({string})
+
+Inserts (or replaces) provided string in current editor
