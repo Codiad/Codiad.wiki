@@ -1,6 +1,9 @@
 To install simply place the contents of the system in a web accessible
 folder.
 
+Note: _Currently the system is only tested on Apache 2+ in a Unix filesystem._
+_Use on a Windows server will most likely cause pathing issues._
+
 **Ensure that the following have write capabilities:**
 
     /config.php
