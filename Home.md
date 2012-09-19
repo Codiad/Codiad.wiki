@@ -6,6 +6,8 @@ This wiki explains some of the core functionality and system procedures for the 
 
 [Installation](https://github.com/Fluidbyte/Codiad/wiki/Installation) - Getting the system installed and running
 
+[Hot Keys](https://github.com/Fluidbyte/Codiad/wiki/Hot-Keys) - List of keybindings for the system/editor
+
 **System Information:**
 
 [System & Structure](https://github.com/Fluidbyte/Codiad/wiki/System-and-Structure) - The structure of the system
@@ -21,6 +23,5 @@ This wiki explains some of the core functionality and system procedures for the 
 [Editor](https://github.com/Fluidbyte/Codiad/wiki/API-Editor) - Working with the `editor` object
 
 [Active Files](https://github.com/Fluidbyte/Codiad/wiki/API-Active) - Working with the `active` object
-
 
 
