@@ -58,6 +58,12 @@ Saves the contents of the currently active file
 
 Removes the file from the active list based on provided path
 
+**close**
+
+    active.close({path})
+
+Supporting method for `remove()` method
+
 **rename**
 
     active.rename({old_path},{new_path})
@@ -87,3 +93,10 @@ Returns highlighted text in active editor
     active.insert_text({string})
 
 Inserts (or replaces) provided string in current editor
+
+**move**
+
+    active.move({direction})
+
+Handles CTRL+Up / CTRL+Down active file repositioning key combos
+
