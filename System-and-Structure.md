@@ -14,4 +14,6 @@ The `workspace` directory houses all projects and their files. The `filemanager`
 
 Every action performed on the system utilizes one or more of the components. Components are housed in the `components` directory and loaded into the system at run-time via the `components/load.json` file which looks specifically for a `init.js` and `screen.css` file. All other scripts should be loaded by the `init.js` file via the global function `$.loadScript()' (see `/js/system.js`).
 
-Any server side functions are handled by a `controller.php` file which interfaces with the `class.{component}.php` file to handle processing. 
+Any server side functions are handled by a `controller.php` file which interfaces with the `class.{component}.php` file to handle processing.
+
+To add an entry to the right-hand panel see `components/right_bar.json`. For a list of icon-codes go to `codiad-url/style_guide.php`.
