@@ -24,4 +24,5 @@ This wiki explains some of the core functionality and system procedures for the 
 
 [Active Files](https://github.com/Fluidbyte/Codiad/wiki/API-Active) - Working with the `active` object
 
+[Poller}(https://github.com/Fluidbyte/Codiad/wiki/Poller) - Working with the `poller` object
 
