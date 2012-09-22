@@ -4,6 +4,12 @@ Projects are the core containers for all files and folders and are created at th
 
 ## Methods:
 
+**init**
+
+    project.init()
+
+Loaded on startup, calls any other functions tied to projects
+
 **load_current**
 
     project.load_current()
