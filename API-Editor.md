@@ -40,6 +40,12 @@ Sets the theme of the editor
 
 Sets the content of the editor
 
+**set_font_size**
+
+    editor.set_font_size({size},{instance})
+
+Sets the font size (Int) in pixels for the instance
+
 **set_highlight_line**
 
     editor.set_highlight_line({True/False},{instance})
@@ -93,3 +99,33 @@ Returns highlighted text of editor with ID provided
     editor.insert_text({id},{string})
 
 Inserts string into editor with ID provided
+
+**focus**
+
+   editor.focus({id});
+
+Focuses the editor based on ID
+
+**cursor_tracking**
+
+    editor.cursor_tracking({id})
+
+Initializes cursor tracking for editor with supplied ID
+
+**bind_keys**
+
+    editor.bind_keys({instance})
+
+Binds key combos to editor instance
+
+**open_search**
+
+    editor.open_search({type})
+
+Opens `find` or `replace` type search dialog on active editor
+
+**search**
+
+    editor.search({action})
+
+Performs `find`, `replace`, or `replace_all` actions on active editor
