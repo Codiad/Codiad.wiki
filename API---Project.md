@@ -39,3 +39,9 @@ Opens the New Project dialog and handles response
     project.delete({name},{path})
 
 Opens the Project Delete dialog and handles response
+
+**get_current**
+
+    project.get_current();
+
+Returns the currently opened project
