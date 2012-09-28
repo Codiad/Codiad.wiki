@@ -100,6 +100,12 @@ Returns highlighted text of editor with ID provided
 
 Inserts string into editor with ID provided
 
+**goto_line**
+
+    editor.goto_line({id},{line})
+
+Jumps to specified line in editor with ID provided
+
 **focus**
 
    editor.focus({id});
