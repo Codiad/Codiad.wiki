@@ -60,9 +60,9 @@ Creates a new object based on parameters passed in
 
 **index**
 
-    filemanager.index({path})
+    filemanager.index({path},{rescan})
 
-Outputs all contents from path
+Outputs all contents from path into file tree. Rescan (T/F) is optional parameter, see `rescan` below
 
 **rescan**
 
