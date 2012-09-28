@@ -126,9 +126,15 @@ Repaths any open sub-nodes after a rename of a directory
 
 **delete_node**
 
-    filemanager_delete_node({path})
+    filemanager.delete_node({path})
 
 Deletes node element based on supplied path
+
+**search**
+
+    filemanager.search({path})
+
+Opens file search (grep) dialog and process search at supplied path
 
 **upload_to_node**
 
