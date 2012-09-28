@@ -27,3 +27,7 @@ This wiki explains some of the core functionality and system procedures for the 
 [Poller](https://github.com/Fluidbyte/Codiad/wiki/Poller) - Working with the `poller` object
 
 [Terminal](https://github.com/Fluidbyte/Codiad/wiki/Terminal) - Working with the `terminal` object
+
+**Third Party Components and Forks**
+
+[Components & Forks](https://github.com/Fluidbyte/Codiad/wiki/3rd-party-and-Beta-Components-,-Mods-and-Forks)
