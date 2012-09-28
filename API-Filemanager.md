@@ -64,6 +64,12 @@ Creates a new object based on parameters passed in
 
 Outputs all contents from path
 
+**rescan**
+
+    filemanager.rescan({path})
+
+Rescans and loads contents of folder at path supplied and any open children directories
+
 **open_file**
 
     filemanager.open({path})
