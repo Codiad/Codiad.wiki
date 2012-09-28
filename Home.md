@@ -1,6 +1,6 @@
 ## Summary
 
-This wiki explains some of the core functionality and system procedures for the Codia platform.
+This wiki explains some of the core functionality and system procedures for the **[Codiad](http://www.codiad.com)** platform.
 
 **Basic:**
 
