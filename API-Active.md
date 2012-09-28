@@ -94,6 +94,12 @@ Returns highlighted text in active editor
 
 Inserts (or replaces) provided string in current editor
 
+**goto_line**
+
+    active.goto_line({line})
+
+Jumps to specified line in current editor
+
 **move**
 
     active.move({direction})
