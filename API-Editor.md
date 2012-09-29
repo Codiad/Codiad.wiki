@@ -114,7 +114,7 @@ Jumps to specified line in editor with ID provided
 
 **focus**
 
-   editor.focus({id});
+    editor.focus({id});
 
 Focuses the editor based on ID
 
