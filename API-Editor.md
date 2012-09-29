@@ -70,6 +70,12 @@ Sets wether or not indent guides should be shown
 
 Sets the display style of code folding (See Ace Documentation)
 
+**set_wrap_mode**
+
+    editor.set_wrap_mode({True/False},{instance})
+
+Sets whether or not lines will wrap (true) or scroll (false) 
+
 **get_content**
 
     editor.get_content({id})
