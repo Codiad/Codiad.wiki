@@ -1,0 +1,32 @@
+Almost immediately after launch many people asked 'how do I point to live sites outside of the `workspace`?' or similar questions. In order to address this, here is the official suggestion.
+
+## The Challenge
+
+Let's say you have a standard install of Apache where the webroot is `/var/www`. You install Codiad to the root level at `/var/www/codiad`.
+
+If you started a project called `my_project` it's contents would reside at...
+
+    /var/www/codiad/workspace/my_project
+
+Now, let's say you have a Virtual Host pointing to a directory that houses the live version of this project at...
+
+    /var/www/sites/my_project
+
+Your goal is to be able to edit the files on the live site. This can be achieved in several ways with the system, but the most successful (and recommended) method is with a link.
+
+## The Solution
+
+Using either the terminal built into Codiad, or via SSH or another CLI access method simply recreate the project folder via the following:
+
+1. Remove the existing folder:
+
+    rmdir -r /var/www/codiad/workspace/my_project
+
+2. Recreate the path as a link:
+
+    ln /var/www/sites/my_project /var/www/codiad/workspace/my_project
+
+Where the `ln` is followed by the path to the live site, then followed by the path where the project workspace resided.
+
+This will create a link so your server sees all of the contents of the live site in the workspace path where it expects to see it. 
+    
