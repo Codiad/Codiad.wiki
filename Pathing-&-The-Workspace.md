@@ -28,5 +28,8 @@ First, make sure you've created the project in Codiad, then using either the ter
 
 Where the `ln -s` is followed by the path to the live site, then followed by the path where the project workspace resided.
 
-This will create a link so your server sees all of the contents of the live site in the workspace path where it expects to see it. 
-    
+This will create a link so your server sees all of the contents of the live site in the workspace path where it expects to see it.
+
+**Important Note**
+
+Keep in mind - this will point the folder, but you'll still need to make sure the system has permissions to write to the directory. If your server is running suPHP or elevated permissions on PHP processes this won't be an issue, however, adding write capabilities to a live site can be a security issue. The point of the `workspace` is giving the ability to isolate writing to a specific directory.
