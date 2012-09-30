@@ -20,11 +20,11 @@ Using either the terminal built into Codiad, or via SSH or another CLI access me
 
 1. Remove the existing folder:
 
-    rmdir -r /var/www/codiad/workspace/my_project
+    `rmdir -r /var/www/codiad/workspace/my_project`
 
 2. Recreate the path as a link:
 
-    ln /var/www/sites/my_project /var/www/codiad/workspace/my_project
+    `ln /var/www/sites/my_project /var/www/codiad/workspace/my_project`
 
 Where the `ln` is followed by the path to the live site, then followed by the path where the project workspace resided.
 
