@@ -8,6 +8,8 @@ This wiki explains some of the core functionality and system procedures for the 
 
 * **[Hot Keys](https://github.com/Fluidbyte/Codiad/wiki/Hot-Keys)** - List of keybindings for the system/editor
 
+* **[Pathing & The Workspace](https://github.com/Fluidbyte/Codiad/wiki/Pathing-&-The-Workspace)** - Changing pathing to work in other directories on the server
+
 **System Information:**
 
 * **[System & Structure](https://github.com/Fluidbyte/Codiad/wiki/System-and-Structure)** - The structure of the system
