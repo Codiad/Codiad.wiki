@@ -16,7 +16,7 @@ Your goal is to be able to edit the files on the live site. This can be achieved
 
 ## The Solution
 
-Using either the terminal built into Codiad, or via SSH or another CLI access method simply recreate the project folder via the following:
+First, make sure you've created the project in Codiad, then using either the terminal built into Codiad, or via SSH or another CLI access method simply recreate the project folder via the following:
 
 1. Remove the existing folder:
 
@@ -24,9 +24,9 @@ Using either the terminal built into Codiad, or via SSH or another CLI access me
 
 2. Recreate the path as a link:
 
-    `ln /var/www/sites/my_project /var/www/codiad/workspace/my_project`
+    `ln -s /var/www/sites/my_project /var/www/codiad/workspace/my_project`
 
-Where the `ln` is followed by the path to the live site, then followed by the path where the project workspace resided.
+Where the `ln -s` is followed by the path to the live site, then followed by the path where the project workspace resided.
 
 This will create a link so your server sees all of the contents of the live site in the workspace path where it expects to see it. 
     
