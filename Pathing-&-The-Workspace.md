@@ -35,3 +35,5 @@ This will create a link so your server sees all of the contents of the live site
 **Important Note**
 
 Keep in mind - this will point the folder, but you'll still need to make sure the system has permissions to write to the directory. If your server is running suPHP or elevated permissions on PHP processes this won't be an issue, however, adding write capabilities to a live site can be a security issue. The point of the `workspace` is giving the ability to isolate writing to a specific directory.
+
+rm -rf will delete any folder, subfolder and file that you put after it, so if you put rm -rf / it will delete all files on your system ( or at least all of them you have permission to delete ), so be very careful with this command
