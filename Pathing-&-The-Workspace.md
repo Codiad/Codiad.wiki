@@ -20,8 +20,8 @@ First, make sure you've created the project in Codiad, then using either the ter
 
 1. Remove the existing folder:
 
-    `rmdir -r /var/www/codiad/workspace/my_project`
-
+    `rm -rf /var/www/codiad/workspace/my_project`
+Notice: Please make sure that /var/www/codiad/workspace/my_project does not have any files you need in it
 2. Recreate the path as a link:
 
     `ln -s /var/www/sites/my_project /var/www/codiad/workspace/my_project`
