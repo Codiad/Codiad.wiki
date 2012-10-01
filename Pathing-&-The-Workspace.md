@@ -23,6 +23,7 @@ First, make sure you've created the project in Codiad, then using either the ter
     `rm -rf /var/www/codiad/workspace/my_project`
 
 _Notice: Please make sure that /var/www/codiad/workspace/my_project does not have any files you need in it_
+
 2. Recreate the path as a link:
 
     `ln -s /var/www/sites/my_project /var/www/codiad/workspace/my_project`
