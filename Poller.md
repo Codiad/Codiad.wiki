@@ -15,3 +15,9 @@ Starts the poller interval and calls any startup functions
     poller.check_auth()
 
 Checks to ensure user session exists (and as a keep-alive). Also checks to ensure the user account has not been deleted from the system.
+
+**save_drafts**
+
+    poller.save_drafts()
+
+Runs on interval to save draft of edits to local storage, allowing for recovery should browser crash or session timeout
