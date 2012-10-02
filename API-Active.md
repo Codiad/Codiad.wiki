@@ -10,6 +10,18 @@ Any files opened with the editor are loaded into the `active` object. This area 
 
 Loads the event listeners for the `active` object
 
+**check_draft**
+
+    active.check_draft({path})
+
+Checks if a draft of the file is stored in local storage
+
+**remove_draft**
+
+    active.remove_draft({path})
+
+Removes draft object from local storage
+
 **get_id**
 
     active.get_id()
