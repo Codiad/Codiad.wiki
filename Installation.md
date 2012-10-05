@@ -4,6 +4,8 @@ folder.
 Note: _Currently the system is only tested on Apache 2+ in a Unix filesystem._
 _Use on a Windows server will most likely cause pathing issues._
 
+First step is to rename `config.example.php` to `config.php`
+
 **Ensure that the following have write capabilities:**
 
     /config.php
