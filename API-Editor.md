@@ -12,319 +12,319 @@ Manage the lifecycle of Editor instances
 
 
 
-## Methods:
+    ## Methods:
 
 
-**getSettings**
+        **getSettings**
 
 
-Retrieve editor settings from localStorage
+            Retrieve editor settings from localStorage
 
 
-**addInstance**
+        **addInstance**
 
 
-Create a new editor instance attached to given session
+            Create a new editor instance attached to given session
 
 
-**exterminate**
+        **exterminate**
 
 
-Remove all Editor instances
+            Remove all Editor instances
 
 
-**removeSession**
+        **removeSession**
 
 
-Detach EditSession session from all Editor instances replacing
+            Detach EditSession session from all Editor instances replacing
 
-them with replacementSession
+            them with replacementSession
 
 
-**forEach**
+        **forEach**
 
 
-Convenience function to iterate over Editor instances
+            Convenience function to iterate over Editor instances
 
-Parameters:
+            Parameters:
 
-fn - {Function} callback called with each member as an
+            fn - {Function} callback called with each member as an
 
-argument
+            argument
 
 
-**getActive**
+        **getActive**
 
 
-Get the currently active Editor instance
+            Get the currently active Editor instance
 
-In a multi-pane setup this would correspond to the
+            In a multi-pane setup this would correspond to the
 
-editor pane user is currently working on.
+            editor pane user is currently working on.
 
 
-**setActive**
+        **setActive**
 
 
-Set an editor instance as active
+            Set an editor instance as active
 
-Parameters:
+            Parameters:
 
-i - {Editor}
+            i - {Editor}
 
 
-**setSession**
+        **setSession**
 
 
-Change the EditSession of Editor instance
+            Change the EditSession of Editor instance
 
-Parameters:
+            Parameters:
 
-session - {EditSession}
+            session - {EditSession}
 
-i - {Editor}
+            i - {Editor}
 
 
-**selectMode**
+        **selectMode**
 
 
-Select file mode by extension
+            Select file mode by extension
 
-Parameters:
+            Parameters:
 
-e - {String} File extension
+            e - {String} File extension
 
 
-**setMode**
+        **setMode**
 
 
-Set the editor mode
+            Set the editor mode
 
-Parameters:
+            Parameters:
 
-m - {TextMode} mode
+            m - {TextMode} mode
 
-i - {Editor} Editor (Defaults to active editor)
+            i - {Editor} Editor (Defaults to active editor)
 
 
-**setTheme**
+        **setTheme**
 
 
-Set the editor theme
+            Set the editor theme
 
-Parameters:
+            Parameters:
 
-t - {String} theme eg. twilight, cobalt etc.
+            t - {String} theme eg. twilight, cobalt etc.
 
-i - {Editor} Editor instance (If omitted, Defaults to all editors)
+            i - {Editor} Editor instance (If omitted, Defaults to all editors)
 
-For a list of themes supported by Ace - refer :
+            For a list of themes supported by Ace - refer :
 
-https://github.com/ajaxorg/ace/tree/master/lib/ace/theme
+            https://github.com/ajaxorg/ace/tree/master/lib/ace/theme
 
-TODO: Provide support for custom themes
+            TODO: Provide support for custom themes
 
 
-**setContent**
+        **setContent**
 
 
-Set contents of the editor
+            Set contents of the editor
 
-Parameters:
+            Parameters:
 
-c - {String} content
+            c - {String} content
 
-i - {Editor} (Defaults to active editor)
+            i - {Editor} (Defaults to active editor)
 
 
-**setFontSize**
+        **setFontSize**
 
 
-Set Font Size
+            Set Font Size
 
-Set the font for all Editor instances and remember
+            Set the font for all Editor instances and remember
 
-the value for Editor instances to be created in
+            the value for Editor instances to be created in
 
-future
+            future
 
-Parameters:
+            Parameters:
 
-s - {Number} font size
+            s - {Number} font size
 
-i - {Editor} Editor instance  (If omitted, Defaults to all editors)
+            i - {Editor} Editor instance  (If omitted, Defaults to all editors)
 
 
-**setHighlightLine**
+        **setHighlightLine**
 
 
-Enable/disable Highlighting of active line
+            Enable/disable Highlighting of active line
 
-Parameters:
+            Parameters:
 
-h - {Boolean}
+            h - {Boolean}
 
-i - {Editor} Editor instance ( If left out, setting is
+            i - {Editor} Editor instance ( If left out, setting is
 
-applied to all editors )
+            applied to all editors )
 
 
-**setPrintMargin**
+        **setPrintMargin**
 
 
-Show/Hide print margin indicator
+            Show/Hide print margin indicator
 
-Parameters:
+            Parameters:
 
-p - {Number} print margin column
+            p - {Number} print margin column
 
-i - {Editor}  (If omitted, Defaults to all editors)
+            i - {Editor}  (If omitted, Defaults to all editors)
 
 
-**setIndentGuides**
+        **setIndentGuides**
 
 
-Show/Hide indent guides
+            Show/Hide indent guides
 
-Parameters:
+            Parameters:
 
-g - {Boolean}
+            g - {Boolean}
 
-i - {Editor}  (If omitted, Defaults to all editors)
+            i - {Editor}  (If omitted, Defaults to all editors)
 
 
-**setCodeFolding**
+        **setCodeFolding**
 
 
-Enable/Disable Code Folding
+            Enable/Disable Code Folding
 
-Parameters:
+            Parameters:
 
-f - {Boolean}
+            f - {Boolean}
 
-i - {Editor}  (If omitted, Defaults to all editors)
+            i - {Editor}  (If omitted, Defaults to all editors)
 
 
-**setWrapMode**
+        **setWrapMode**
 
 
-Enable/Disable Line Wrapping
+            Enable/Disable Line Wrapping
 
-Parameters:
+            Parameters:
 
-w - {Boolean}
+            w - {Boolean}
 
-i - {Editor}  (If omitted, Defaults to all editors)
+            i - {Editor}  (If omitted, Defaults to all editors)
 
 
-**getContent**
+        **getContent**
 
 
-Get content from editor
+            Get content from editor
 
-Parameters:
+            Parameters:
 
-i - {Editor} (Defaults to active editor)
+            i - {Editor} (Defaults to active editor)
 
 
-**resize**
+        **resize**
 
 
-Resize the editor - Trigger the editor to readjust its layout
+            Resize the editor - Trigger the editor to readjust its layout
 
-esp if the container has been resized manually.
+            esp if the container has been resized manually.
 
-Parameters:
+            Parameters:
 
-i - {Editor} (Defaults to active editor)
+            i - {Editor} (Defaults to active editor)
 
 
-**changeListener**
+        **changeListener**
 
 
-Mark the instance as changed (in the user interface)
+            Mark the instance as changed (in the user interface)
 
-upon change in the document content.
+            upon change in the document content.
 
-Parameters:
+            Parameters:
 
-i - {Editor}
+            i - {Editor}
 
 
-**getSelectedText**
+        **getSelectedText**
 
 
-Get Selected Text
+            Get Selected Text
 
-Parameters:
+            Parameters:
 
-i - {Editor} (Defaults to active editor)
+            i - {Editor} (Defaults to active editor)
 
 
-**insertText**
+        **insertText**
 
 
-Insert text
+            Insert text
 
-Parameters:
+            Parameters:
 
-val - {String} Text to be inserted
+            val - {String} Text to be inserted
 
-i - {Editor} (Defaults to active editor)
+            i - {Editor} (Defaults to active editor)
 
 
-**gotoLine**
+        **gotoLine**
 
 
-Move the cursor to a particular line
+            Move the cursor to a particular line
 
-Parameters:
+            Parameters:
 
-line - {Number} Line number
+            line - {Number} Line number
 
-i - {Editor} Editor instance
+            i - {Editor} Editor instance
 
 
-**focus**
+        **focus**
 
 
-Focus an editor
+            Focus an editor
 
-Parameters:
+            Parameters:
 
-i - {Editor} Editor instance (Defaults to current editor)
+            i - {Editor} Editor instance (Defaults to current editor)
 
 
-**cursorTracking**
+        **cursorTracking**
 
 
-Setup Cursor Tracking
+            Setup Cursor Tracking
 
-Parameters:
+            Parameters:
 
-i - {Editor} (Defaults to active editor)
+            i - {Editor} (Defaults to active editor)
 
 
-**bindKeys**
+        **bindKeys**
 
 
-Setup Key bindings
+            Setup Key bindings
 
-Parameters:
+            Parameters:
 
-i - {Editor}
+            i - {Editor}
 
 
-**openSearch**
+        **openSearch**
 
 
-Present the Search (Find + Replace) dialog box
+            Present the Search (Find + Replace) dialog box
 
 
-**search**
+        **search**
 
 
-Perform Search (Find + Replace) operation
+            Perform Search (Find + Replace) operation
 
 
 
