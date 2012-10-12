@@ -1,4 +1,5 @@
-# codiad.editor
+## codiad.editor
+
 
 
 Editor Component for Codiad
@@ -7,12 +8,13 @@ Editor Component for Codiad
 
 Manage the lifecycle of Editor instances
 
+
 ---
 
 
 
 
-## Methods:
+### Methods:
 
 
 -  **getSettings**
@@ -46,9 +48,17 @@ Manage the lifecycle of Editor instances
 
    Convenience function to iterate over Editor instances
 
-   Parameters:
+   
 
-   fn - {Function} callback called with each member as an
+   **Parameters:**
+
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>fn</td><td>Function</td><td> callback called with each member as an</td></tr>
+
+   </table>
 
    argument
 
@@ -68,9 +78,17 @@ Manage the lifecycle of Editor instances
 
    Set an editor instance as active
 
-   Parameters:
+   
 
-   i - {Editor}
+   **Parameters:**
+
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>i</td><td>Editor</td><td></td></tr>
+
+   </table>
 
 
 -  **setSession**
@@ -78,11 +96,19 @@ Manage the lifecycle of Editor instances
 
    Change the EditSession of Editor instance
 
-   Parameters:
+   
 
-   session - {EditSession}
+   **Parameters:**
 
-   i - {Editor}
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>session</td><td>EditSession</td><td></td></tr>
+
+   <tr><td>i</td><td>Editor</td><td></td></tr>
+
+   </table>
 
 
 -  **selectMode**
@@ -90,9 +116,17 @@ Manage the lifecycle of Editor instances
 
    Select file mode by extension
 
-   Parameters:
+   
 
-   e - {String} File extension
+   **Parameters:**
+
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>e</td><td>String</td><td> File extension</td></tr>
+
+   </table>
 
 
 -  **setMode**
@@ -100,11 +134,19 @@ Manage the lifecycle of Editor instances
 
    Set the editor mode
 
-   Parameters:
+   
 
-   m - {TextMode} mode
+   **Parameters:**
 
-   i - {Editor} Editor (Defaults to active editor)
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>m</td><td>TextMode</td><td> mode</td></tr>
+
+   <tr><td>i</td><td>Editor</td><td> Editor (Defaults to active editor)</td></tr>
+
+   </table>
 
 
 -  **setTheme**
@@ -112,17 +154,25 @@ Manage the lifecycle of Editor instances
 
    Set the editor theme
 
-   Parameters:
+   
 
-   t - {String} theme eg. twilight, cobalt etc.
+   **Parameters:**
 
-   i - {Editor} Editor instance (If omitted, Defaults to all editors)
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>t</td><td>String</td><td> theme eg. twilight, cobalt etc.</td></tr>
+
+   <tr><td>i</td><td>Editor</td><td> Editor instance (If omitted, Defaults to all editors)</td></tr>
+
+   </table>
 
    For a list of themes supported by Ace - refer :
 
-   https://github.com/ajaxorg/ace/tree/master/lib/ace/theme
+   **https** : //github.com/ajaxorg/ace/tree/master/lib/ace/theme
 
-   TODO: Provide support for custom themes
+   **TODO** :  Provide support for custom themes
 
 
 -  **setContent**
@@ -130,11 +180,19 @@ Manage the lifecycle of Editor instances
 
    Set contents of the editor
 
-   Parameters:
+   
 
-   c - {String} content
+   **Parameters:**
 
-   i - {Editor} (Defaults to active editor)
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>c</td><td>String</td><td> content</td></tr>
+
+   <tr><td>i</td><td>Editor</td><td> (Defaults to active editor)</td></tr>
+
+   </table>
 
 
 -  **setFontSize**
@@ -148,11 +206,19 @@ Manage the lifecycle of Editor instances
 
    future
 
-   Parameters:
+   
 
-   s - {Number} font size
+   **Parameters:**
 
-   i - {Editor} Editor instance  (If omitted, Defaults to all editors)
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>s</td><td>Number</td><td> font size</td></tr>
+
+   <tr><td>i</td><td>Editor</td><td> Editor instance  (If omitted, Defaults to all editors)</td></tr>
+
+   </table>
 
 
 -  **setHighlightLine**
@@ -160,11 +226,19 @@ Manage the lifecycle of Editor instances
 
    Enable/disable Highlighting of active line
 
-   Parameters:
+   
 
-   h - {Boolean}
+   **Parameters:**
 
-   i - {Editor} Editor instance ( If left out, setting is
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>h</td><td>Boolean</td><td></td></tr>
+
+   <tr><td>i</td><td>Editor</td><td> Editor instance ( If left out, setting is</td></tr>
+
+   </table>
 
    applied to all editors )
 
@@ -174,11 +248,19 @@ Manage the lifecycle of Editor instances
 
    Show/Hide print margin indicator
 
-   Parameters:
+   
 
-   p - {Number} print margin column
+   **Parameters:**
 
-   i - {Editor}  (If omitted, Defaults to all editors)
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>p</td><td>Number</td><td> print margin column</td></tr>
+
+   <tr><td>i</td><td>Editor</td><td>  (If omitted, Defaults to all editors)</td></tr>
+
+   </table>
 
 
 -  **setIndentGuides**
@@ -186,11 +268,19 @@ Manage the lifecycle of Editor instances
 
    Show/Hide indent guides
 
-   Parameters:
+   
 
-   g - {Boolean}
+   **Parameters:**
 
-   i - {Editor}  (If omitted, Defaults to all editors)
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>g</td><td>Boolean</td><td></td></tr>
+
+   <tr><td>i</td><td>Editor</td><td>  (If omitted, Defaults to all editors)</td></tr>
+
+   </table>
 
 
 -  **setCodeFolding**
@@ -198,11 +288,19 @@ Manage the lifecycle of Editor instances
 
    Enable/Disable Code Folding
 
-   Parameters:
+   
 
-   f - {Boolean}
+   **Parameters:**
 
-   i - {Editor}  (If omitted, Defaults to all editors)
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>f</td><td>Boolean</td><td></td></tr>
+
+   <tr><td>i</td><td>Editor</td><td>  (If omitted, Defaults to all editors)</td></tr>
+
+   </table>
 
 
 -  **setWrapMode**
@@ -210,11 +308,19 @@ Manage the lifecycle of Editor instances
 
    Enable/Disable Line Wrapping
 
-   Parameters:
+   
 
-   w - {Boolean}
+   **Parameters:**
 
-   i - {Editor}  (If omitted, Defaults to all editors)
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>w</td><td>Boolean</td><td></td></tr>
+
+   <tr><td>i</td><td>Editor</td><td>  (If omitted, Defaults to all editors)</td></tr>
+
+   </table>
 
 
 -  **getContent**
@@ -222,9 +328,17 @@ Manage the lifecycle of Editor instances
 
    Get content from editor
 
-   Parameters:
+   
 
-   i - {Editor} (Defaults to active editor)
+   **Parameters:**
+
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>i</td><td>Editor</td><td> (Defaults to active editor)</td></tr>
+
+   </table>
 
 
 -  **resize**
@@ -234,9 +348,17 @@ Manage the lifecycle of Editor instances
 
    esp if the container has been resized manually.
 
-   Parameters:
+   
 
-   i - {Editor} (Defaults to active editor)
+   **Parameters:**
+
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>i</td><td>Editor</td><td> (Defaults to active editor)</td></tr>
+
+   </table>
 
 
 -  **changeListener**
@@ -246,9 +368,17 @@ Manage the lifecycle of Editor instances
 
    upon change in the document content.
 
-   Parameters:
+   
 
-   i - {Editor}
+   **Parameters:**
+
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>i</td><td>Editor</td><td></td></tr>
+
+   </table>
 
 
 -  **getSelectedText**
@@ -256,9 +386,17 @@ Manage the lifecycle of Editor instances
 
    Get Selected Text
 
-   Parameters:
+   
 
-   i - {Editor} (Defaults to active editor)
+   **Parameters:**
+
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>i</td><td>Editor</td><td> (Defaults to active editor)</td></tr>
+
+   </table>
 
 
 -  **insertText**
@@ -266,11 +404,19 @@ Manage the lifecycle of Editor instances
 
    Insert text
 
-   Parameters:
+   
 
-   val - {String} Text to be inserted
+   **Parameters:**
 
-   i - {Editor} (Defaults to active editor)
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>val</td><td>String</td><td> Text to be inserted</td></tr>
+
+   <tr><td>i</td><td>Editor</td><td> (Defaults to active editor)</td></tr>
+
+   </table>
 
 
 -  **gotoLine**
@@ -278,11 +424,19 @@ Manage the lifecycle of Editor instances
 
    Move the cursor to a particular line
 
-   Parameters:
+   
 
-   line - {Number} Line number
+   **Parameters:**
 
-   i - {Editor} Editor instance
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>line</td><td>Number</td><td> Line number</td></tr>
+
+   <tr><td>i</td><td>Editor</td><td> Editor instance</td></tr>
+
+   </table>
 
 
 -  **focus**
@@ -290,9 +444,17 @@ Manage the lifecycle of Editor instances
 
    Focus an editor
 
-   Parameters:
+   
 
-   i - {Editor} Editor instance (Defaults to current editor)
+   **Parameters:**
+
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>i</td><td>Editor</td><td> Editor instance (Defaults to current editor)</td></tr>
+
+   </table>
 
 
 -  **cursorTracking**
@@ -300,9 +462,17 @@ Manage the lifecycle of Editor instances
 
    Setup Cursor Tracking
 
-   Parameters:
+   
 
-   i - {Editor} (Defaults to active editor)
+   **Parameters:**
+
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>i</td><td>Editor</td><td> (Defaults to active editor)</td></tr>
+
+   </table>
 
 
 -  **bindKeys**
@@ -310,9 +480,17 @@ Manage the lifecycle of Editor instances
 
    Setup Key bindings
 
-   Parameters:
+   
 
-   i - {Editor}
+   **Parameters:**
+
+   <table>
+
+   <tr><th>Parameter</th><th>Type</th><th>Details</th></tr>
+
+   <tr><td>i</td><td>Editor</td><td></td></tr>
+
+   </table>
 
 
 -  **openSearch**
@@ -325,6 +503,7 @@ Manage the lifecycle of Editor instances
 
 
    Perform Search (Find + Replace) operation
+
 
 
 
