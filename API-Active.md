@@ -15,88 +15,88 @@ Track and manage EditSession instaces of files being edited.
 ## Methods:
 
 
-**checkDraft**
+-  **checkDraft**
 
 
-Drafts
+   Drafts
 
 
-**getPath**
+-  **getPath**
 
 
-Get active editor path
+   Get active editor path
 
 
-**check**
+-  **check**
 
 
-Check if opened by another user
+   Check if opened by another user
 
 
-**add**
+-  **add**
 
 
-Add newly opened file to list
+   Add newly opened file to list
 
 
-**focus**
+-  **focus**
 
 
-Focus on opened file
+   Focus on opened file
 
 
-**markChanged**
+-  **markChanged**
 
 
-Mark changed
+   Mark changed
 
 
-**save**
+-  **save**
 
 
-Save active editor
+   Save active editor
 
 
-**remove**
+-  **remove**
 
 
-Remove file
+   Remove file
 
 
-**rename**
+-  **rename**
 
 
-Process rename
+   Process rename
 
 
-**openInBrowser**
+-  **openInBrowser**
 
 
-Open in Browser
+   Open in Browser
 
 
-**getSelectedText**
+-  **getSelectedText**
 
 
-Get Selected Text
+   Get Selected Text
 
 
-**insertText**
+-  **insertText**
 
 
-Insert Text
+   Insert Text
 
 
-**gotoLine**
+-  **gotoLine**
 
 
-Goto Line
+   Goto Line
 
 
-**move**
+-  **move**
 
 
-Move Up (Key Combo)
+   Move Up (Key Combo)
 
 
 
