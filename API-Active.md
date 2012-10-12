@@ -1,120 +1,102 @@
-## Summary:
+# codiad.active
 
-Any files opened with the editor are loaded into the `active` object. This area allows for accesing all open files.
+
+Active Files Component for Codiad
+
+---------------------------------
+
+Track and manage EditSession instaces of files being edited.
+
+---
+
+
+
 
 ## Methods:
 
-**init**
 
-    active.init()
+**checkDraft**
 
-Loads the event listeners for the `active` object
 
-**check_draft**
+Drafts
 
-    active.check_draft({path})
 
-Checks if a draft of the file is stored in local storage
+**getPath**
 
-**remove_draft**
 
-    active.remove_draft({path})
+Get active editor path
 
-Removes draft object from local storage
-
-**get_id**
-
-    active.get_id()
-
-Returns the editor ID of the active editor
-
-**get_path**
-
-    active.get_path()
-
-Returns the path of the active editor
 
 **check**
 
-    active.check({path})
 
-Calls the controller to verify if the active file is currently opened by another user
+Check if opened by another user
+
 
 **add**
 
-    active.add({path})
 
-Adds the editor instance to the list of active files
+Add newly opened file to list
+
 
 **focus**
 
-    active.focus({path})
 
-Focuses the editor based on the path supplied
+Focus on opened file
 
-**mark_changed**
 
-    active.mark_changed()
+**markChanged**
 
-Listener called by the `editor` instance which watches for changes to the file content in the editor
+
+Mark changed
+
 
 **save**
 
-    active.save()
 
-Saves the contents of the currently active file
+Save active editor
+
 
 **remove**
 
-    active.remove({path})
 
-Removes the file from the active list based on provided path
+Remove file
 
-**close**
-
-    active.close({path})
-
-Supporting method for `remove()` method
 
 **rename**
 
-    active.rename({old_path},{new_path})
 
-Renames and changes data attributes when a file or folder/path is renamed
+Process rename
 
-**resize**
 
-    active.resize()
+**openInBrowser**
 
-Applies the `resize` method to all active editors (window resize, initial load)
 
-**open_in_browser**
+Open in Browser
 
-    active.open_in_browser()
 
-Opens the active file in a new browser window
+**getSelectedText**
 
-**get_selected_text**
 
-    active.get_selected_text()
+Get Selected Text
 
-Returns highlighted text in active editor
 
-**insert_text**
+**insertText**
 
-    active.insert_text({string})
 
-Inserts (or replaces) provided string in current editor
+Insert Text
 
-**goto_line**
 
-    active.goto_line({line})
+**gotoLine**
 
-Jumps to specified line in current editor
+
+Goto Line
+
 
 **move**
 
-    active.move({direction})
 
-Handles CTRL+Up / CTRL+Down active file repositioning key combos
+Move Up (Key Combo)
+
+
 
