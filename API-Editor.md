@@ -1,143 +1,330 @@
-## Summary:
+# codiad.editor
 
-Manages the instantiation and events for the editor objects (Ace Editor)
+
+Editor Component for Codiad
+
+---------------------------
+
+Manage the lifecycle of Editor instances
+
+---
+
+
+
 
 ## Methods:
 
-**open**
 
-    editor.open({path},{content})
+**getSettings**
 
-Initial call to open a new instance of the editor
 
-**get_id**
+Retrieve editor settings from localStorage
 
-    editor.get_id({path})
 
-Returns the editor ID based on the provided path
+**addInstance**
 
-**select_mode**
 
-    editor.select_mode({file_extension})
+Create a new editor instance attached to given session
 
-Returns the syntax mode of the editor based on the file extension provided
 
-**set_mode**
+**exterminate**
 
-    editor.set_mode({mode},{instance})
 
-Sets the syntax mode of the editor
+Remove all Editor instances
 
-**set_theme**
 
-    editor.set_theme({theme},{instance})
+**removeSession**
 
-Sets the theme of the editor
 
-**set_content**
+Detach EditSession session from all Editor instances replacing
 
-    editor.set_content({content},{instance})
+them with replacementSession
 
-Sets the content of the editor
 
-**set_font_size**
+**forEach**
 
-    editor.set_font_size({size},{instance})
 
-Sets the font size (Int) in pixels for the instance
+Convenience function to iterate over Editor instances
 
-**set_highlight_line**
+Parameters:
 
-    editor.set_highlight_line({True/False},{instance})
+fn - {Function} callback called with each member as an
 
-Sets wether or not current line should be highlighted
+argument
 
-**set_print_margin**
 
-    editor.set_print_margin({True/False},{instance})
+**getActive**
 
-Sets wether or not print margin should be shown
 
-**set_indent_guides**
+Get the currently active Editor instance
 
-    editor.set_indent_guides({True/False},{instance})
+In a multi-pane setup this would correspond to the
 
-Sets wether or not indent guides should be shown
+editor pane user is currently working on.
 
-**set_code_folding**
 
-    editor.set_code_folder({folding_style},{instance})
+**setActive**
 
-Sets the display style of code folding (See Ace Documentation)
 
-**set_wrap_mode**
+Set an editor instance as active
 
-    editor.set_wrap_mode({True/False},{instance})
+Parameters:
 
-Sets whether or not lines will wrap (true) or scroll (false) 
+i - {Editor}
 
-**get_content**
 
-    editor.get_content({id})
+**setSession**
 
-Returns the content of the editor based on supplied ID
+
+Change the EditSession of Editor instance
+
+Parameters:
+
+session - {EditSession}
+
+i - {Editor}
+
+
+**selectMode**
+
+
+Select file mode by extension
+
+Parameters:
+
+e - {String} File extension
+
+
+**setMode**
+
+
+Set the editor mode
+
+Parameters:
+
+m - {TextMode} mode
+
+i - {Editor} Editor (Defaults to active editor)
+
+
+**setTheme**
+
+
+Set the editor theme
+
+Parameters:
+
+t - {String} theme eg. twilight, cobalt etc.
+
+i - {Editor} Editor instance (If omitted, Defaults to all editors)
+
+For a list of themes supported by Ace - refer :
+
+https://github.com/ajaxorg/ace/tree/master/lib/ace/theme
+
+TODO: Provide support for custom themes
+
+
+**setContent**
+
+
+Set contents of the editor
+
+Parameters:
+
+c - {String} content
+
+i - {Editor} (Defaults to active editor)
+
+
+**setFontSize**
+
+
+Set Font Size
+
+Set the font for all Editor instances and remember
+
+the value for Editor instances to be created in
+
+future
+
+Parameters:
+
+s - {Number} font size
+
+i - {Editor} Editor instance  (If omitted, Defaults to all editors)
+
+
+**setHighlightLine**
+
+
+Enable/disable Highlighting of active line
+
+Parameters:
+
+h - {Boolean}
+
+i - {Editor} Editor instance ( If left out, setting is
+
+applied to all editors )
+
+
+**setPrintMargin**
+
+
+Show/Hide print margin indicator
+
+Parameters:
+
+p - {Number} print margin column
+
+i - {Editor}  (If omitted, Defaults to all editors)
+
+
+**setIndentGuides**
+
+
+Show/Hide indent guides
+
+Parameters:
+
+g - {Boolean}
+
+i - {Editor}  (If omitted, Defaults to all editors)
+
+
+**setCodeFolding**
+
+
+Enable/Disable Code Folding
+
+Parameters:
+
+f - {Boolean}
+
+i - {Editor}  (If omitted, Defaults to all editors)
+
+
+**setWrapMode**
+
+
+Enable/Disable Line Wrapping
+
+Parameters:
+
+w - {Boolean}
+
+i - {Editor}  (If omitted, Defaults to all editors)
+
+
+**getContent**
+
+
+Get content from editor
+
+Parameters:
+
+i - {Editor} (Defaults to active editor)
+
 
 **resize**
 
-    editor.resize({id})
 
-Runs Ace Editor's resize function against the editor
+Resize the editor - Trigger the editor to readjust its layout
 
-**change_listener**
+esp if the container has been resized manually.
 
-    editor.change_listener({instance})
+Parameters:
 
-Activates the event listener tied to `active.mark_change()`
+i - {Editor} (Defaults to active editor)
 
-**get_selected_text**
 
-    editor.get_selected_text({id})
+**changeListener**
 
-Returns highlighted text of editor with ID provided
 
-**insert_text**
+Mark the instance as changed (in the user interface)
 
-    editor.insert_text({id},{string})
+upon change in the document content.
 
-Inserts string into editor with ID provided
+Parameters:
 
-**goto_line**
+i - {Editor}
 
-    editor.goto_line({id},{line})
 
-Jumps to specified line in editor with ID provided
+**getSelectedText**
+
+
+Get Selected Text
+
+Parameters:
+
+i - {Editor} (Defaults to active editor)
+
+
+**insertText**
+
+
+Insert text
+
+Parameters:
+
+val - {String} Text to be inserted
+
+i - {Editor} (Defaults to active editor)
+
+
+**gotoLine**
+
+
+Move the cursor to a particular line
+
+Parameters:
+
+line - {Number} Line number
+
+i - {Editor} Editor instance
+
 
 **focus**
 
-    editor.focus({id});
 
-Focuses the editor based on ID
+Focus an editor
 
-**cursor_tracking**
+Parameters:
 
-    editor.cursor_tracking({id})
+i - {Editor} Editor instance (Defaults to current editor)
 
-Initializes cursor tracking for editor with supplied ID
 
-**bind_keys**
+**cursorTracking**
 
-    editor.bind_keys({instance})
 
-Binds key combos to editor instance
+Setup Cursor Tracking
 
-**open_search**
+Parameters:
 
-    editor.open_search({type})
+i - {Editor} (Defaults to active editor)
 
-Opens `find` or `replace` type search dialog on active editor
+
+**bindKeys**
+
+
+Setup Key bindings
+
+Parameters:
+
+i - {Editor}
+
+
+**openSearch**
+
+
+Present the Search (Find + Replace) dialog box
+
 
 **search**
 
-    editor.search({action})
 
-Performs `find`, `replace`, or `replace_all` actions on active editor
+Perform Search (Find + Replace) operation
+
+
+
