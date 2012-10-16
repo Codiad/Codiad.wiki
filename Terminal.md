@@ -1,8 +1,8 @@
 ## Summary:
 
-The terminal allows for more advanced interaction with the file system based on the php `exec` command and permissions allotted on the installation server.
+The terminal allows for more advanced interaction with the file system based on permissions allotted on the installation server.
 
-See `/components/terminal/config.php` for initial configuration options.
+See `/components/terminal/emulator/term.php` for initial configuration options.
 
 ## Methods:
 
@@ -11,9 +11,3 @@ See `/components/terminal/config.php` for initial configuration options.
     terminal.open()
 
 Opens the terminal dialog
-
-**run_command**
-
-    terminal.run_command({command})
-
-Runs a command against the terminal
