@@ -8,6 +8,6 @@ See `/components/terminal/emulator/term.php` for initial configuration options.
 
 **open**
 
-    terminal.open()
+    codiad.terminal.open();
 
 Opens the terminal dialog
