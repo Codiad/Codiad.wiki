@@ -1,7 +1,7 @@
 To install simply place the contents of the system in a web accessible
 folder.
 
-Note: _Currently the system is only tested on Apache 2+ in a Unix filesystem._
+Note: _Currently the system is only tested on Apache 2+ and Nginx in a Unix filesystem._
 _Use on a Windows server will most likely cause pathing issues._
 
 First step is to rename `config.example.php` to `config.php`
