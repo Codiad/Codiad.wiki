@@ -24,10 +24,16 @@ Plugin file contains information about the plugin, like name or author. It is fo
             "action" : "codiad.yourplugin.doSomething();",
             "icon" : "icon-info-circled",
             "title" : "This will be displayed in the rightbar"
+            }],
+        "contextmenu" : [{
+            "action" : "codiad.yourplugin.doSomething();",
+            "icon" : "icon-info-circled",
+            "applies-to": "both",
+            "title" : "This will be displayed in the contextmenu"
             }]
-    }]
+        }]
 
-A list of all icons can be found in style_guide.php of your installation. The rightbar section is optional and not required. 
+A list of all icons can be found in style_guide.php of your installation. The rightbar section and the contextmenu section is optional and not required. 
 
 **Javascript File**
 
