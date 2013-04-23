@@ -28,7 +28,7 @@ Plugin file contains information about the plugin, like name or author. It is fo
         "contextmenu" : [{
             "action" : "codiad.yourplugin.doSomething();",
             "icon" : "icon-info-circled",
-            "applies-to": "both",
+            "applies-to" : "both",
             "title" : "This will be displayed in the contextmenu"
             }]
         }]
