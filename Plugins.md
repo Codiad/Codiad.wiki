@@ -8,7 +8,7 @@ Put the folder of your plugin into the plugins folder. Enable it in the "Plugins
 
 ## How to write own plugins
 
-Each plugin needs at least 2 files to have in its directory. 
+Each plugin needs at least 2 files to have in its directory. There is also a template available at https://github.com/Fluidbyte/Codiad-Plugin-Template
 
 
 **Meta Data File**
