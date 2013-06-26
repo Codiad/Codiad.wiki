@@ -24,7 +24,12 @@ you will be greeted with a login screen.
 
 ***Nginx***
 
-The following nginx configuration file might not follow all the nginx best practices, but can be a good starting point to set up a Codiad instance. Copy it in ```/etc/nginx/site-available``` and make a symlink toward it from ```/etc/nginx/site-enabled``` to enable it, then restart your nginx server usually with ```sudo service nginx restart```.
+The following nginx configuration file might not follow all the nginx best practices, but can be a good starting point to set up a Codiad instance. Copy it in ```/etc/nginx/site-available``` and symlink it from ```/etc/nginx/site-enabled``` to enable it:
+```
+cd /etc/nginx/site-enabled
+ln -s /etc/nginx/site-available .
+```
+Finally restart your nginx server, usually with ```sudo service nginx restart```.
 ```nginx
 server {
 	#listen   80; ## listen for ipv4; this line is default and implied
