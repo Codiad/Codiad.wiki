@@ -11,6 +11,7 @@ First step is to rename `config.example.php` to `config.php`
     /config.php
     /data
     /workspace
+    /plugins
     
 Navigate in your browser to the URL where the system is placed and the
 installer screen will appear. If any dependencies have not been met the
