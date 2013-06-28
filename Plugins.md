@@ -20,6 +20,7 @@ Plugin file contains information about the plugin, like name or author. It is fo
     [{ "author" : "Your Name",
         "version": "Your Version",
         "name" : "Your Plugin Name",
+        "url" : "Your Repositry Url",
         "rightbar" : [{
             "action" : "codiad.yourplugin.doSomething();",
             "icon" : "icon-info-circled",
