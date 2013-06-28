@@ -56,6 +56,7 @@ To provide new functionally, you can also extend existing functions by hooking i
 
 ```javascript
 init: function () {
+    // look for entry with specific onclick and replace it's onclick function
     $('#sb-right a[onclick="codiad.update.check();"]').attr("onclick", "codiad.autoupdate.check();");
 }
 ```
@@ -64,6 +65,7 @@ init: function () {
 
 ```
 init: function() {
+    // look for menu entry and replace it's onclick function
     $('#context-menu a[onclick="codiad.filemanager.uploadToNode($(\\'#context-menu\\').attr(\\'data-path\\'));"]').attr("onclick", "codiad.demo.denied();");
 }
 ```
@@ -73,9 +75,11 @@ Advanced example for overwritting dialogs:
 ```javascript
 init: function() {
     $('#modal-content').hover(function() {
+        // look for a button and replace it's onclick function
         $('#modal-content a[onclick*=\\'codiad.plugin_manager.install\\']').each(function() {
             $(this).attr("onclick", "codiad.demo.denied();");
         });
+        // look for a inputfield by name and replace it's onclick function
         $('#modal-content input[name="project_path"]').attr("readonly", true);
     },function() {});
 }
