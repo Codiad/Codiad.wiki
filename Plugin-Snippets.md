@@ -24,6 +24,7 @@ Saving that, we are also editing our ```init.js``` like
 ```
 (function (global, $) {
 
+    // get the relative path of our plugin
     var codiad = global.codiad,
         scripts= document.getElementsByTagName('script'),
         path = scripts[scripts.length-1].src.split('?')[0],
@@ -31,6 +32,7 @@ Saving that, we are also editing our ```init.js``` like
 
     $(window)
         .load(function() {
+            // start the plugin
             codiad.example.init();
         });
 
@@ -40,6 +42,7 @@ Saving that, we are also editing our ```init.js``` like
         dialog: curpath + 'dialog.php',
 
         init: function () {
+            // use codiad functions to load a dialog with 500px width and our example
             codiad.modal.load(500, this.dialog + '?action=example');
         };
 })(this, jQuery);
