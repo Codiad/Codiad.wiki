@@ -71,3 +71,15 @@ Loaded on startup, calls any other functions if required
     screen.css
     
 Used for adding your custom style classes. Can be stored in your plugins folder or assigned to a theme.
+
+## Quality Guideline
+
+Depending of your functionally, we suggest you to use a three tier model, having a class, a controller and a dialog for your plugin.
+
+``` 
+/class.yourplugin.php
+/controller.php
+/dialog.php
+```
+
+The javascript part of your plugin should communicate with the controller for non-gui actions and with the dialog for gui-actions.
