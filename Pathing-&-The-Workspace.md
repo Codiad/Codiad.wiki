@@ -1,6 +1,10 @@
-Almost immediately after launch many people asked 'how do I point to live sites outside of the `workspace`?' or similar questions. In order to address this, here is the official suggestion.
+Almost immediately after launch many people asked 'how do I point to live sites outside of the `workspace`?' or similar questions. In order to address this, here are 2 official suggestions.
 
-## The Challenge
+## Absolute Path Projects
+
+On *nix systems, Codiad supports having projects outside of the `workspace`. You just have to enter the direct path to your desired folder during the project creation.
+
+## Symlink Workspace Projects
 
 Let's say you have a standard install of Apache where the webroot is `/var/www`. You install Codiad to the root level at `/var/www/codiad`.
 
