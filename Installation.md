@@ -4,8 +4,6 @@ folder.
 Note: _Currently the system is only tested on Apache 2+ and Nginx in a Unix filesystem._
 _Use on a Windows server will most likely cause pathing issues._
 
-First step is to rename `config.example.php` to `config.php`
-
 **Ensure that the following have write capabilities:**
 
     /config.php
@@ -22,6 +20,31 @@ set your timezone and submit the form. If everything goes as planned
 you will be greeted with a login screen.
 
 **Web server configuration examples**
+
+***Apache 2*** 
+
+Open your configuration file, normally located at ```/etc/apache2/sites-available/default```
+
+```
+<VirtualHost *:80>
+        DocumentRoot /var/www
+        <Directory />
+                Options -Indexes FollowSymLinks MultiViews
+        </Directory>
+        
+        # If you want to disable php execution in your workspace, remove the comments
+        #<DirectoryMatch "^.+/workspace">
+        #        AllowOverride None
+        #        Options -Execcgi -Indexes -FollowSymLinks -MultiViews
+        #        RemoveHandler .php .phtml .php3 .php4 .php5 .cgi .htaccess
+        #        Addhandler text/plain .php .phtml .php3 .php4 .php5 .cgi .htaccess
+        #        php_admin_flag engine off
+        #        Deny from all
+        #</DirectoryMatch>
+</VirtualHost>
+```
+
+Finally start your apache2 server, usually with ```service apache2 restart``` 
 
 ***Nginx***
 
