@@ -17,3 +17,7 @@ Every action performed on the system utilizes one or more of the components. Com
 Any server side functions are handled by a `controller.php` file which interfaces with the `class.{component}.php` file to handle processing.
 
 To add an entry to the right-hand panel see `components/right_bar.json`. For a list of icon-codes go to `codiad-url/style_guide.php`.
+
+### Plugins
+
+Plugins are quite similar then components, but stored in another location of the codiad main directory. You can automatically download them from the plugin market or just put them manually in the `plugins` directory. Each plugin contains a metadata file, named `plugin.json`, containing author, version and description. Codiad looks on each start for a `init.js` and `screen.css` file and starts the plugin. All other scripts should be loaded by the `init.js` file via the global function `$.loadScript()' (see https://github.com/Fluidbyte/Codiad-Plugin-Template).
