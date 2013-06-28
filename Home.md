@@ -33,6 +33,10 @@ This wiki explains some of the core functionality and system procedures for the 
 * **[Plugins](https://github.com/Codiad/Codiad/wiki/Plugins)** - Working with plugins
 * **[Snippets] (https://github.com/Codiad/Codiad/wiki/Plugin-Snippets)** - Examples
 
+**Themes**
+
+* **[Themes](https://github.com/Codiad/Codiad/wiki/Themes)** - Working with themes
+
 **Third Party Components and Forks**
 
 * **[Components & Forks](https://github.com/Codiad/Codiad/wiki/3rd-party-and-Beta-Components-,-Mods-and-Forks)**
