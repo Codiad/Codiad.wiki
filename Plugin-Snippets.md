@@ -1,5 +1,50 @@
 This page is intends to show you some examples how to handle different usecases.
 
+## Displaying a dialog window in your plugin
+
+Normally your plugin should do something. Therefore often a small dialog window is required. How do we get it? First we need to edit our ``` dialog.php``` to add a small html snippet like 
+
+```php
+<?php
+    // For config related stuff, we need to include the common.php
+    require_once('../../common.php');   
+    // also we check for authenitification
+    checkSession();
+
+    // let as switch between our different actions if we want to display different dialogs
+    switch($_GET['action']){
+        case 'example':
+            echo '<b>Hello World</b>';
+            break;           
+    }   
+?>
+```
+Saving that, we are also editing our ```init.js``` like
+
+```
+(function (global, $) {
+
+    var codiad = global.codiad,
+        scripts= document.getElementsByTagName('script'),
+        path = scripts[scripts.length-1].src.split('?')[0],
+        curpath = path.split('/').slice(0, -1).join('/')+'/';
+
+    $(window)
+        .load(function() {
+            codiad.example.init();
+        });
+
+    codiad.example = {
+
+        controller: curpath + 'controller.php',
+        dialog: curpath + 'dialog.php',
+
+        init: function () {
+            codiad.modal.load(500, this.dialog + '?action=example');
+        };
+})(this, jQuery);
+```
+
 ## Hooking into an existing function to provide a new functionallity
 
 To provide new functionally, you can also extend existing functions by hooking into their method and overwritting it.
