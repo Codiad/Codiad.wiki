@@ -2,7 +2,7 @@ This page is intends to show you some examples how to handle different usecases.
 
 ## Hooking into an existing function to provide a new functionallity
 
-Depending 
+To provide new functionally, you can also extend existing functions by hooking into their method and overwritting it.
 
 - Example for overwritting rightbar menu entries: 
 
@@ -11,7 +11,7 @@ init: function () {
     $('#sb-right a[onclick="codiad.update.check();"]').attr("onclick", "codiad.autoupdate.check();");
 }
 ```
-$(\
+
 - Example for overwritting filemanager contextmenu entries
 
 ```
