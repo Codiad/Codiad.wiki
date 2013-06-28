@@ -28,8 +28,6 @@ This wiki explains some of the core functionality and system procedures for the 
 
 * **[Poller](https://github.com/Codiad/Codiad/wiki/Poller)** - Working with the `poller` object
 
-* **[Terminal](https://github.com/Codiad/Codiad/wiki/Terminal)** - Working with the `terminal` object
-
 **Plugins**
 
 * **[Plugins](https://github.com/Codiad/Codiad/wiki/Plugins)** - Working with plugins
