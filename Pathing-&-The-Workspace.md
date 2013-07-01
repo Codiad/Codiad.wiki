@@ -4,6 +4,8 @@ Almost immediately after launch many people asked 'how do I point to live sites 
 
 On *nix systems, Codiad supports having projects outside of the `workspace`. You just have to enter the direct path to your desired folder during the project creation.
 
+    /var/www/sites/my_project
+
 ## Symlink Workspace Projects
 
 Let's say you have a standard install of Apache where the webroot is `/var/www`. You install Codiad to the root level at `/var/www/codiad`.
