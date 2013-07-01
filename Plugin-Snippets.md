@@ -76,6 +76,8 @@ Advanced example for overwritting dialogs:
 init: function() {
     $('#modal-content').hover(function() {
         // look for a button and replace it's onclick function
+        $('#modal-content a[onclick=\\'codiad.plugin_manager.install();\\']').attr("readonly", true);
+        // look for a set of buttons and replace it's onclick function
         $('#modal-content a[onclick*=\\'codiad.plugin_manager.install\\']').each(function() {
             $(this).attr("onclick", "codiad.demo.denied();");
         });
