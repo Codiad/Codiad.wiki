@@ -25,6 +25,7 @@ Plugin file contains information about the plugin, like name or author. It is fo
         "version": "Your Version",
         "name" : "Your Plugin Name",
         "url" : "Your Repositry Url",
+        "exclude" : "",
         "rightbar" : [{
             "action" : "codiad.yourplugin.doSomething();",
             "icon" : "icon-info-circled",
@@ -38,7 +39,7 @@ Plugin file contains information about the plugin, like name or author. It is fo
             }]
         }]
 
-A list of all icons can be found in style_guide.php of your installation. The rightbar section and the contextmenu section is optional and not required. 
+A list of all icons can be found in style_guide.php of your installation. The ```rightbar``` section, the ```contextmenu``` section and the ```exclude``` is optional and not required. 
 
 **Javascript File**
 
