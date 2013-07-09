@@ -43,9 +43,9 @@ A list of all icons can be found in style_guide.php of your installation. The ``
 
 **Using the exclude function**
 
-```exlude``` defines files or directories which are not changed during an automated update through the plugin manager. 
+The ```exlude``` defines files or directories which are not changed during an automated update through the plugin manager. 
 
-```"exlude" : "data,config.json"``` will not modify the directory ```data``` and ```config.json```
+`"exlude" : "data,config.json"` will not modify the directory `data` and `config.json` from automatic updates
 
 **Javascript File**
 
