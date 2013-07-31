@@ -1,4 +1,4 @@
-## [codiad.editor](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L27)
+## [codiad.editor](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L27)
 
 
 
