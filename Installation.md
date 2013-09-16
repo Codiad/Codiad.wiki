@@ -10,6 +10,7 @@ _Use on a Windows server will most likely cause pathing issues._
     /data
     /workspace
     /plugins
+    /themes
     
 Navigate in your browser to the URL where the system is placed and the
 installer screen will appear. If any dependencies have not been met the
