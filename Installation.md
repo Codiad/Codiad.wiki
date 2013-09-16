@@ -29,7 +29,7 @@ For a proper usage of the marketplace you need to set the following parameter
 and the following extensions to be loaded
 
     ZIP
-    OPENSLL
+    OPENSSL
 
 Note: Codiad will also work without these enabled.
 
