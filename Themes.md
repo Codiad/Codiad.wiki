@@ -24,3 +24,7 @@ Theme file contains information about the theme, like name or author. It is form
         "version": "Your Version",
         "url" : "Your Repository URL"
         }]
+
+**How to assign a preview to the market**
+
+Just attach a screenshot to your repository.
