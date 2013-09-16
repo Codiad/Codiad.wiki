@@ -4,6 +4,10 @@ Themes are design extensions for Codiad to give your personal style to your user
 
 All themes are located in `themes`. Put your new theme in this folder and replace the default theme in your configuration with the foldername of your theme: https://github.com/Codiad/Codiad/blob/master/config.example.php#L20
 
+## How to get your own theme into the marketplace
+
+If you would like to submit a theme , please email the GitHub repository and information about your theme  to dev[at]codiad.com. Please note: While we test themes before adding them to this list we cannot garuntee quality or provide any warranty. If you have any issues please address them directly with the theme author.
+
 ## How to create a new theme for Codiad
 
 Generally spoken, the easiest way is to copy the `default` folder and edit it to your needs. For public using of your theme, we would prefer to create a new repository on github containing all your changes. This repository should have at least one `readme.md` and `theme.json`. One example can be found at https://github.com/daeks/Codiad-Theme-Modern. 
