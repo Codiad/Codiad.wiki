@@ -20,6 +20,19 @@ Enter the requested information to create a user account, project, and
 set your timezone and submit the form. If everything goes as planned 
 you will be greeted with a login screen.
 
+**(Optional Installation Settings)**
+
+For a proper usage of the marketplace you need to set the following parameter
+
+    allow_url_fopen On
+
+and the following extensions to be loaded
+
+    ZIP
+    OPENSLL
+
+Note: Codiad will also work without these enabled.
+
 **Web server configuration examples**
 
 ***Apache 2*** 
