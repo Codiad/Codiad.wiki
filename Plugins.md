@@ -41,7 +41,7 @@ Plugin file contains information about the plugin, like name or author. It is fo
 
 A list of all icons can be found in style_guide.php of your installation. The ```rightbar``` section, the ```contextmenu``` section and the ```exclude``` is optional and not required. 
 
-** How to assign a preview to the market **
+**How to assign a preview to the market**
 
 Just attach a screenshot to your repository.
 
