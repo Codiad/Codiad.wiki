@@ -87,4 +87,4 @@ init: function() {
 }
 ```
 
-More examples could be found at https://github.com/daeks/CodiadDemo/blob/master/demo/instance.instance.js
+More examples could be found at https://github.com/Codiad/CodiadDemo/blob/master/demo/instance.instance.js
