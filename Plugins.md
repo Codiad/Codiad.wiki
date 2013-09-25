@@ -12,7 +12,7 @@ If you would like to submit a plugin, please email the GitHub repository and inf
 
 ## How to write own plugins
 
-Each plugin needs at least 2 files to have in its directory. There is also a template available at https://github.com/Fluidbyte/Codiad-Plugin-Template
+Each plugin needs at least 2 files to have in its directory. There is also a template available at https://github.com/Codiad/Codiad-Plugin-Template
 
 
 **Meta Data File**
