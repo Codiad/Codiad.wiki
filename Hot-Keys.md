@@ -2,6 +2,8 @@
 
 List of Hotkeys currently supported by the system and editor
 
+Ctrl/CMND may need to be interchanged depending on your system configuration. 
+
 * `ESC` - Close any open dialogs / Exit multiedit
 * `CTRL+S` - Save current file
 * `CTRL+O` - Open current file in browser
@@ -11,6 +13,7 @@ List of Hotkeys currently supported by the system and editor
 * `CTRL+A` - Select all
 * `CTRL+D` - Delete current line(s)
 * `CTRL+P` - Find matching element [{()}]
+* `CTRL+L` - Go To Line
 * `CTRL+Up-Arrow` - Move up editor in active list
 * `CTRL+Down-Arrow` - Move down editor in active list
 * `ALT+Up-Arrow` - Move current line(s) up
