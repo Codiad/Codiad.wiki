@@ -6,7 +6,7 @@ All themes are located in `themes`. Put your new theme in this folder and replac
 
 ## How to get your own theme into the marketplace
 
-If you would like to submit a theme , please email the GitHub repository and information about your theme  to dev[at]codiad.com. Please note: While we test themes before adding them to this list we cannot garuntee quality or provide any warranty. If you have any issues please address them directly with the theme author.
+If you would like to submit a theme , please email the GitHub repository and information about your theme  to dev[at]codiad.com. Please note: While we test themes before adding them to this list we cannot guarantee quality or provide any warranty. If you have any issues please address them directly with the theme author.
 
 ## How to create a new theme for Codiad
 
