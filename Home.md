@@ -10,7 +10,7 @@ This wiki explains some of the core functionality and system procedures for the 
 
 * **[Pathing & The Workspace](https://github.com/Codiad/Codiad/wiki/Pathing-&-The-Workspace)** - Changing pathing to work in other directories on the server
 
-* **[External Authentification](https://github.com/Codiad/Codiad/wiki/External-Auth-Bridge)** - Using different authentification methods
+* **[External Authentification](https://github.com/Codiad/Codiad/wiki/External-Auth)** - Using different authentification methods
 
 **System Information:**
 
