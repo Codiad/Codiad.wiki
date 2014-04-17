@@ -2,18 +2,20 @@ Newer versions of Codiad (starting with 2.x) allow to use a custom auth scheme t
 
 **Preconditions** 
 
-- Each user which should have access over an external auth bridge has to be configured in Codiad as well. 
-- The knowledge of the password is not required
+- Each user who should have access over an external auth bridge has to be configured in Codiad as well. 
+- The knowledge of the password in Codiad is not required.
 
 **Setup**
 
-- Create or install an external auth bridge to your local Codiad installation. A template containing the minium amount of information is ```$_SESSION['user']```. Additional paramesters are for language, template and project.
+- Create or install an external auth bridge to your local Codiad installation. A template containing the minium amount of information is ```$_SESSION['user']```. Additional parameters are for language, template and project.
 
-        $_SESSION['user'] = 'test';
+        <?php 
+                $_SESSION['user'] = 'test';
 
-        $_SESSION['lang'] = 'en';
-        $_SESSION['theme'] = 'default';
-        $_SESSION['project'] = 'test';
+                $_SESSION['lang'] = 'en';
+                $_SESSION['theme'] = 'default';
+                $_SESSION['project'] = 'test';
+        ?>
 
 - To enable external auth bridge, open your config.php and enable external auth with the path to your local bridge
 
