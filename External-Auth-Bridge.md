@@ -19,4 +19,4 @@ Newer versions of Codiad (starting with 2.x) allow to use a custom auth scheme t
 
 - To enable external auth bridge, open your config.php and enable external auth with the path to your local bridge
 
-```define("AUTH_PATH", "/path/to/AuthTemplate.php");```
+     ```define("AUTH_PATH", "/path/to/AuthTemplate.php");```
