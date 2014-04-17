@@ -20,7 +20,7 @@ To add an entry to the right-hand panel see `components/right_bar.json`. For a l
 
 ### Plugins
 
-Plugins are quite similar then components, but stored in another location of the codiad main directory. You can automatically download them from the plugin market or just put them manually in the `plugins` directory. Each plugin contains a metadata file, named `plugin.json`, containing author, version and description. Codiad looks on each start for a `init.js` and `screen.css` file and starts the plugin. All other scripts should be loaded by the `init.js` file via the global function `$.loadScript()' (see https://github.com/Fluidbyte/Codiad-Plugin-Template).
+Plugins are quite similar then components, but stored in another location of the codiad main directory. You can automatically download them from the plugin market or just put them manually in the `plugins` directory. Each plugin contains a metadata file, named `plugin.json`, containing author, version and description. Codiad looks on each start for a `init.js` and `screen.css` file and starts the plugin. All other scripts should be loaded by the `init.js` file via the global function `$.loadScript()' (see https://github.com/Codiad/Codiad-Plugin-Template).
 
 ### Themes
 
