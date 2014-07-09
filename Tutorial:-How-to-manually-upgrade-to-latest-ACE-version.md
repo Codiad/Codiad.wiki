@@ -6,7 +6,12 @@
 
 **(Optional) If new modes are included**
 
-Open ```components\editor\init.js``` and add new modes to the javascript array ```availableTextModes```
+- Open ```components\editor\init.js``` and add new modes to the javascript array ```availableTextModes```
+- Open ```components/fileext_textmode/class.fileextension_textmode.php``` and add them also there to array ```availableTextModes```
+
+*(Optional) Add new modes to file extension by defaul*
+
+Open ```components/fileext_textmode/class.fileextension_textmode.php``` and add them also there to array ```defaultExtensions```
 
 **(Optional) If new themes are included**
 
