@@ -4,8 +4,8 @@
 - Extract content from ```src-min-noconflict``` to ```components\editor\ace-editor```
 - Open ```components\editor\ace-editor\ace.js``` and replace ```.ace_editor {position: relative;``` to ```.ace_editor {position: absolute;```
 
-*If new modes are included*
-- Open ```components\editor\init.js``` and add new modes to the javascript array ```availableTextModes```
+**(Optional) If new modes are included**
+Open ```components\editor\init.js``` and add new modes to the javascript array ```availableTextModes```
 
-*If new themes are included*
-- Open ```components\editor\dialog.php``` and add new themes to selectlist
+**(Optional) If new themes are included**
+Open ```components\editor\dialog.php``` and add new themes to selectlist
