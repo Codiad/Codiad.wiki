@@ -14,6 +14,8 @@ This wiki explains some of the core functionality and system procedures for the 
 
 * **[External Authentification](https://github.com/Codiad/Codiad/wiki/External-Auth)** - Using different authentification methods
 
+* **[Tutorial:-How-to-manually-upgrade-to-latest-ACE-version](https://github.com/Codiad/Codiad/wiki/Tutorial:-How-to-manually-upgrade-to-latest-ACE-version)
+
 **System Information:**
 
 * **[System & Structure](https://github.com/Codiad/Codiad/wiki/System-and-Structure)** - The structure of the system
