@@ -1,7 +1,7 @@
 **How to manually upgrade to latest ACE version**
 
 - Download latest package from https://github.com/ajaxorg/ace-builds
-- Extract content from ```src-min-noconflict``` to ```components\editor\ace-editor```
+- Extract javascript-files from ```src-min-noconflict``` to ```components\editor\ace-editor```
 - Open ```components\editor\ace-editor\ace.js``` and replace ```.ace_editor {position: relative;``` to ```.ace_editor {position: absolute;```
 
 **(Optional) If new modes are included**
