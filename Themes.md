@@ -27,4 +27,4 @@ Theme file contains information about the theme, like name or author. It is form
 
 **How to assign a preview to the market**
 
-Just attach a screenshot to your repository.
+Just attach a screenshot, named ```screen.png```, to your repository.
