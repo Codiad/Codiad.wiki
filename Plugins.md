@@ -43,7 +43,7 @@ A list of all icons can be found in style_guide.php of your installation. The ``
 
 **How to assign a preview to the market**
 
-Just attach a screenshot to your repository.
+Just attach a screenshot, named ```screen.png```, to your repository.
 
 **Using the exclude function**
 
