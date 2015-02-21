@@ -22,3 +22,7 @@ Ctrl/CMND may need to be interchanged depending on your system configuration.
 * `ALT+Shift+Down-Arrow` - Copy current line(s) below current
 * `CTRL+Space bar` - Autocomplete
 * `CTRL+Click` - Multiedit
+* `CTRL+Z` - Undo
+* `CTRL+Shift+Z` - Redo
+* `ALT+0` - Fold all
+* `ALT+Shift+0` - Unfold all
