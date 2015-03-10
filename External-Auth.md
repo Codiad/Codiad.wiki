@@ -22,3 +22,5 @@ Newer versions of Codiad (starting with 2.x) allow to use a custom auth scheme t
      ```define("AUTH_PATH", "/path/to/AuthTemplate.php");```
 
 **Examples**
+
+[LDAP](https://github.com/QMXTech/Codiad-LDAPExternalAuth) : An LDAP External Auth bridge for Codiad (see tutorial at destination for setup instructions).
