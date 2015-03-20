@@ -2,6 +2,8 @@
 
 This wiki explains some of the core functionality and system procedures for the **[Codiad](http://www.codiad.com)** platform.
 
+Need Support? Open an issue here: [Codiad Issues](https://github.com/Codiad/Codiad/issues)
+
 **Basic:**
 
 * **[Installation](https://github.com/Codiad/Codiad/wiki/Installation)** - Getting the system installed and running
@@ -20,6 +22,15 @@ This wiki explains some of the core functionality and system procedures for the 
 
 * **[System & Structure](https://github.com/Codiad/Codiad/wiki/System-and-Structure)** - The structure of the system
 
+**Plugins**
+
+* **[Plugins](https://github.com/Codiad/Codiad/wiki/Plugins)** - Working with plugins
+* **[Snippets] (https://github.com/Codiad/Codiad/wiki/Plugin-Snippets)** - Examples
+
+**Themes**
+
+* **[Themes](https://github.com/Codiad/Codiad/wiki/Themes)** - Working with themes
+
 **API & System Interface**
 
 * **[Users](https://github.com/Codiad/Codiad/wiki/API-User)** - Working with the `user` object
@@ -33,15 +44,6 @@ This wiki explains some of the core functionality and system procedures for the 
 * **[Active Files](https://github.com/Codiad/Codiad/wiki/API-Active)** - Working with the `active` object
 
 * **[Poller](https://github.com/Codiad/Codiad/wiki/Poller)** - Working with the `poller` object
-
-**Plugins**
-
-* **[Plugins](https://github.com/Codiad/Codiad/wiki/Plugins)** - Working with plugins
-* **[Snippets] (https://github.com/Codiad/Codiad/wiki/Plugin-Snippets)** - Examples
-
-**Themes**
-
-* **[Themes](https://github.com/Codiad/Codiad/wiki/Themes)** - Working with themes
 
 **Third Party Components and Forks**
 
