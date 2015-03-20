@@ -25,11 +25,13 @@ you will be greeted with a login screen.
 For a proper usage of the marketplace you need to set the following parameter
 
     allow_url_fopen On
+    newrelic.enabled Off (only for newrelic users)
 
 and the following extensions to be loaded
 
     ZIP
     OPENSSL
+    MBSTRING
 
 Note: Codiad will also work without these enabled.
 
