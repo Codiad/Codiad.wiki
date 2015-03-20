@@ -34,12 +34,13 @@ Plugin file contains information about the plugin, like name or author. It is fo
         "contextmenu" : [{
             "action" : "codiad.yourplugin.doSomething();",
             "icon" : "icon-info-circled",
+            "admin" : false,
             "applies-to" : "both",
             "title" : "This will be displayed in the contextmenu"
             }]
         }]
 
-A list of all icons can be found in style_guide.php of your installation. The ```rightbar``` section, the ```contextmenu``` section and the ```exclude``` is optional and not required. 
+A list of all icons can be found in style_guide.php of your installation. The ```rightbar``` section, the ```contextmenu``` section, the ```admin``` flag and the ```exclude``` is optional and not required. 
 
 **How to assign a preview to the market**
 
