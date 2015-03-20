@@ -2,9 +2,12 @@ Almost immediately after launch many people asked 'how do I point to live sites 
 
 ## Absolute Path Projects
 
-On *nix systems, Codiad supports having projects outside of the `workspace`. You just have to enter the direct path to your desired folder during the project creation.
+Codiad supports having projects outside of the `workspace`. You just have to enter the absolute path to your desired folder during the project creation.
 
-    /var/www/sites/my_project
+    UNIX: /var/www/sites/my_project
+    WIN: E:/www/sites/my_project
+
+Note: Absolute paths are restricted by whitelisting in the config. Only included paths are allowed to be used during project creation. 
 
 ## Symlink Workspace Projects
 
