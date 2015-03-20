@@ -1,8 +1,8 @@
 To install simply place the contents of the system in a web accessible
 folder.
 
-Note: _Currently the system is only tested on Apache 2+ and Nginx in a Unix filesystem._
-_Use on a Windows server will most likely cause pathing issues._
+Note: _Currently the system is only tested on real servers based on Unix or WinNT filesystem._
+_Use on a local WAMP package will most likely cause pathing issues._
 
 **Ensure that the following have write capabilities:**
 
