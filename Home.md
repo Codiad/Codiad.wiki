@@ -16,6 +16,6 @@ Need Support? Open an issue here: [Codiad Issues](https://github.com/Codiad/Codi
 
 More information about the API can be found [here](https://github.com/Codiad/Codiad/wiki/API)
 
-**Third Party Components and Forks**
+**Third Party Forks**
 
-* **[Components & Forks](https://github.com/Codiad/Codiad/wiki/3rd-party-and-Beta-Components-,-Mods-and-Forks)**
+* **[Forks](https://github.com/Codiad/Codiad/wiki/Forks)**
