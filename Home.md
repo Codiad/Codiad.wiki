@@ -14,8 +14,6 @@ Need Support? Open an issue here: [Codiad Issues](https://github.com/Codiad/Codi
 | | **[Pathing & The Workspace](https://github.com/Codiad/Codiad/wiki/Pathing-&-The-Workspace)** | **[Themes](https://github.com/Codiad/Codiad/wiki/Themes)** | **[Code Snippets] (https://github.com/Codiad/Codiad/wiki/Plugin-Snippets)** |
 | | | **[External Authentification](https://github.com/Codiad/Codiad/wiki/External-Auth)** | **[Manually upgrade to latest ACE version](https://github.com/Codiad/Codiad/wiki/Tutorial:-How-to-manually-upgrade-to-latest-ACE-version)** |
 
-More information about the API can be found [here](https://github.com/Codiad/Codiad/wiki/API)
+More information about the API can be found [here](https://github.com/Codiad/Codiad/wiki/API).
 
-**Third Party Forks**
-
-* **[Forks](https://github.com/Codiad/Codiad/wiki/Forks)**
+Third party forks can be found [here](https://github.com/Codiad/Codiad/wiki/Forks).
