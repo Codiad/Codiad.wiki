@@ -19,7 +19,7 @@ Extract your firewall zone and enable http port in that zone
     
 ### GIT setup
 
-    sudu yum install git
+    sudo yum install git
 
 ### Install Codiad
 
