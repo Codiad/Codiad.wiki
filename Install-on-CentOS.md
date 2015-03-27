@@ -1,0 +1,35 @@
+This tutorial should demonstrate how to setup Codiad on a CentOS based system. Depending on your installation, some steps might not be required anymore. 
+
+### HTTPD + PHP setup
+
+    sudo yum install httpd
+    sudo systemctl start httpd.service
+    sudo systemctl enable httpd.service
+
+    sudo yum install php
+    sudo systemctl restart httpd.service
+
+To enable access to your httpd from your network, some adjustments to your firewall are required
+
+    firewall-cmd --zone=public --add-service=http --permanent
+    firewall-cmd --reload
+    
+### GIT setup
+
+    sudu yum install git
+
+### Install Codiad
+
+    sudo rm /var/www/html/
+    sudo git clone https://github.com/Codiad/Codiad /var/www/html
+    sudo touch /var/www/html/config.php
+    sudo chown apache:apache -R /var/www/html/
+
+Enable write access to required paths and files for Codiad
+
+    sudo chchon -t httpd_sys_rw_content_t /var/www/html/data/
+    sudo chchon -t httpd_sys_rw_content_t /var/www/html/plugins/
+    sudo chchon -t httpd_sys_rw_content_t /var/www/html/themes/
+    sudo chchon -t httpd_sys_rw_content_t /var/www/html/workspace/
+
+Open your installation with http://your-ip-adress/ and finish the installation. 
