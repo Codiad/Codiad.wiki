@@ -1,1 +1,1 @@
-[Codiad Website](http://codiad.com) | [Support](https://github.com/Codiad/Codiad/issues) | [Marketplace](http://market.codiad.com) | [Documentation](https://github.com/Codiad/Codiad/wiki) | [Twitter](https://twitter.com/codiadide) | [Facebook](https://www.facebook.com/Codiad)
+[Codiad Website](http://codiad.com) | [Support](https://github.com/Codiad/Codiad/issues) | [Plugins](http://market.codiad.com) | [Documentation](https://github.com/Codiad/Codiad/wiki) | [Twitter](https://twitter.com/codiadide) | [Facebook](https://www.facebook.com/Codiad)
