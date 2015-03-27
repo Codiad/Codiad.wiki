@@ -14,7 +14,6 @@ If you would like to submit a plugin, please email the GitHub repository and inf
 
 Each plugin needs at least 2 files to have in its directory. There is also a template available at https://github.com/Codiad/Codiad-Plugin-Template
 
-
 **Meta Data File**
 
     plugin.json
@@ -45,6 +44,10 @@ A list of all icons can be found in style_guide.php of your installation. The ``
 **How to assign a preview to the market**
 
 Just attach a screenshot, named ```screen.png```, to your repository.
+
+**Include to Settings dialog** 
+
+See [Settings & Plugins](https://github.com/Codiad/Codiad/wiki/Settings-and-plugins)
 
 **Using the exclude function**
 
