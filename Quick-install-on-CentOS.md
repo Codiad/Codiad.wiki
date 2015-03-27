@@ -27,6 +27,8 @@ Get your firewall zone and enable http port in that zone (default is public)
     sudo touch /var/www/html/config.php
     sudo chown apache:apache -R /var/www/html/
 
+```rm -rf``` will delete any folder, subfolder and file that you put after it, so if you put ```rm -rf /``` or ```rm -rf *``` it will delete all files on your system ( or at least all of them you have permission to delete ), so be very careful with this command.
+
 Enable write access to required paths and files for Codiad
 
     sudo chchon -t httpd_sys_rw_content_t /var/www/html/data/
