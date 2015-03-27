@@ -23,7 +23,7 @@ Get your firewall zone and enable http port in that zone
 ### Install Codiad
 
     sudo rm /var/www/html/
-    sudo git clone https://github.com/Codiad/Codiad /var/www/html
+    sudo git clone https://github.com/Codiad/Codiad /var/www/html/
     sudo touch /var/www/html/config.php
     sudo chown apache:apache -R /var/www/html/
 
@@ -33,5 +33,6 @@ Enable write access to required paths and files for Codiad
     sudo chchon -t httpd_sys_rw_content_t /var/www/html/plugins/
     sudo chchon -t httpd_sys_rw_content_t /var/www/html/themes/
     sudo chchon -t httpd_sys_rw_content_t /var/www/html/workspace/
+    sudo chchon -t httpd_sys_rw_content_t /var/www/html/config.php
 
 Open your installation with http://your-ip-adress/ and finish the installation. 
