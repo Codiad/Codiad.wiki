@@ -3,11 +3,10 @@ This tutorial should demonstrate how to setup Codiad on a CentOS based system. D
 ### HTTPD + PHP setup
 
     sudo yum install httpd
+    sudo yum install php
+
     sudo systemctl start httpd.service
     sudo systemctl enable httpd.service
-
-    sudo yum install php
-    sudo systemctl restart httpd.service
 
 To enable access to your httpd from your network, some adjustments to your firewall are required
 Extract your firewall zone and enable http port in that zone
