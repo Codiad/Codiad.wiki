@@ -8,8 +8,8 @@ This tutorial should demonstrate how to setup Codiad on a CentOS based system. D
     sudo systemctl start httpd.service
     sudo systemctl enable httpd.service
 
-To enable access to your httpd from your network, some adjustments to your firewall are required
-Extract your firewall zone and enable http port in that zone
+To enable access to your httpd from your network, some adjustments to your firewall are required.
+Get your firewall zone and enable http port in that zone
 
     firewall-cmd --list-all
 
