@@ -28,7 +28,14 @@ Plugin file contains information about the plugin, like name or author. It is fo
         "rightbar" : [{
             "action" : "codiad.yourplugin.doSomething();",
             "icon" : "icon-info-circled",
+            "admin" : false,
             "title" : "This will be displayed in the rightbar"
+            }],
+        "bottombar" : [{
+            "action" : "codiad.yourplugin.doSomething();",
+            "icon" : "icon-info-circled",
+            "admin" : false,
+            "title" : "This will be displayed in the bottombar"
             }],
         "contextmenu" : [{
             "action" : "codiad.yourplugin.doSomething();",
