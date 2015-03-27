@@ -23,7 +23,7 @@ Get your firewall zone and enable http port in that zone (default is public)
 ### Install Codiad
 
     sudo rm -rfv /var/www/html/*
-    sudo git pull https://github.com/Codiad/Codiad /var/www/html/
+    sudo git clone https://github.com/Codiad/Codiad /var/www/html/
     sudo touch /var/www/html/config.php
     sudo chown apache:apache -R /var/www/html/
 
