@@ -10,8 +10,11 @@ This tutorial should demonstrate how to setup Codiad on a CentOS based system. D
     sudo systemctl restart httpd.service
 
 To enable access to your httpd from your network, some adjustments to your firewall are required
+Extract your firewall zone and enable http port in that zone
 
-    firewall-cmd --zone=public --add-service=http --permanent
+    firewall-cmd --list-all
+
+    firewall-cmd --zone=your-zone --add-service=http --permanent
     firewall-cmd --reload
     
 ### GIT setup
