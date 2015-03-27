@@ -16,7 +16,7 @@ This tutorial should demonstrate how to setup Codiad on an Ubuntu based system. 
 Note: On Ubuntu 13.04 or below the default path is ```/var/www/```
 
     sudo rm -rfv /var/www/html/*
-    sudo git pull https://github.com/Codiad/Codiad /var/www/html/
+    sudo git clone https://github.com/Codiad/Codiad /var/www/html/
     sudo touch /var/www/html/config.php
     sudo chown www-data:www-data -R /var/www/html/
 
