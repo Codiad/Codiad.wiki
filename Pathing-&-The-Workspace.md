@@ -7,7 +7,7 @@ Codiad supports having projects outside of the `workspace`. You just have to ent
     UNIX: /var/www/sites/my_project
     WIN: E:/www/sites/my_project
 
-Note: Absolute paths are restricted by whitelisting in the config. Only included paths are allowed to be used during project creation. To add other paths except your workspace, you have to modify
+Note: Absolute paths are restricted by whitelisting in the config.php. Only included paths are allowed to be used during project creation. To add other paths except your workspace, you have to modify
 
     define("WHITEPATHS", BASE_PATH . ",/home");
 
