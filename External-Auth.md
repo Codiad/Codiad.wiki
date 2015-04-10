@@ -24,3 +24,5 @@ Newer versions of Codiad (starting with 2.x) allow to use a custom auth scheme t
 **Examples**
 
 [Codiad-LDAPExternalAuth](https://github.com/QMXTech/Codiad-LDAPExternalAuth) : An LDAP External Auth bridge for Codiad (see tutorial at destination for setup instructions).
+
+[Codiad-HTTP External Auth](https://gist.github.com/basteln3rk/4cab14ebd990e46efaef): shows how to integrate HTTP Basic authentication with Codiad, and create users in Codiad configuration if required
