@@ -3,7 +3,7 @@
 
 Welcome to **Codiad** Wiki. Codiad is a web-based IDE framework with a small footprint and minimal requirements.
 
-This wiki is the main source of documentation for developers working with (or contributing to) the Codiad project. If this is your first time hearing about Codiad, we recommend starting with the [Codiad website](www.codiad.com) or our [Live Demo](http://demo.codiad.com/).
+This wiki is the main source of documentation for developers working with (or contributing to) the Codiad project. If this is your first time hearing about Codiad, we recommend starting with the [Codiad website](http://www.codiad.com) or our [Live Demo](http://demo.codiad.com/).
 
 Need Support? Open an issue here: [Codiad Issues](https://github.com/Codiad/Codiad/issues)
 
