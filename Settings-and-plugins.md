@@ -1,5 +1,5 @@
 ## Summary:
-Plugins are able to hook into the settings of Codiad since vXYZ to provide their own config on a common place.
+Plugins are able to hook into the settings of Codiad since v2.5.0 to provide their own config on a common place.
 
 ### How to add your plugin to the settings
 Expand your ``plugin.json``:
