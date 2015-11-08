@@ -38,3 +38,11 @@ If you want to implement a more complex logic like preprocessing your configs us
 The user decides whether the settings of plugins are synced or not. Please respect that. In order to grant this save your configs with a key that starts with ``codiad.plugin.`` in the localStorage.
 
 If you want to modify (change, add or delete) your configs before the synchronisation listen to the amplify publication ``settings.save``.
+
+### React on changes
+To react on changed settings listen to the amplify publication ``settings.changed``.
+```js
+amplify.subscribe('settings.changed', function(){
+    //React here on changed settings
+});
+```
