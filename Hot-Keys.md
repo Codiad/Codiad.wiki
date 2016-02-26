@@ -26,3 +26,4 @@ Ctrl/CMND may need to be interchanged depending on your system configuration.
 * `CTRL+Shift+Z` - Redo
 * `ALT+0` - Fold all
 * `ALT+Shift+0` - Unfold all
+* `CTRL+/` - Comment Line
