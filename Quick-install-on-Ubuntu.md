@@ -3,7 +3,7 @@ This tutorial should demonstrate how to setup Codiad on an Ubuntu based system. 
 ### HTTPD + PHP setup
 
     sudo apt-get install apache2
-    sudo apt-get install php
+    sudo apt-get install php5
 
     sudo service apache2 restart
     
