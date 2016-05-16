@@ -4,6 +4,10 @@ This tutorial should demonstrate how to setup Codiad on an Ubuntu based system. 
 
     sudo apt-get install apache2
     sudo apt-get install php5
+    
+    Note: On Ubuntu 16.04 use:
+    sudo apt-get install php (installs php7.0)
+    sudo apt-get install php-zip php-mbstring
 
     sudo service apache2 restart
     
