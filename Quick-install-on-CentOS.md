@@ -31,10 +31,10 @@ Get your firewall zone and enable http port in that zone (default is public)
 
 Enable write access to required paths and files for Codiad
 
-    sudo chchon -t httpd_sys_rw_content_t /var/www/html/data/
-    sudo chchon -t httpd_sys_rw_content_t /var/www/html/plugins/
-    sudo chchon -t httpd_sys_rw_content_t /var/www/html/themes/
-    sudo chchon -t httpd_sys_rw_content_t /var/www/html/workspace/
-    sudo chchon -t httpd_sys_rw_content_t /var/www/html/config.php
+    sudo chcon -t httpd_sys_rw_content_t /var/www/html/data/
+    sudo chcon -t httpd_sys_rw_content_t /var/www/html/plugins/
+    sudo chcon -t httpd_sys_rw_content_t /var/www/html/themes/
+    sudo chcon -t httpd_sys_rw_content_t /var/www/html/workspace/
+    sudo chcon -t httpd_sys_rw_content_t /var/www/html/config.php
 
 Open your installation with http://your-ip-adress/ and finish the installation. 
