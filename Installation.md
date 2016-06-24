@@ -2,6 +2,7 @@
 
 - [Quick Installation on Ubuntu](https://github.com/Codiad/Codiad/wiki/Quick-install-on-Ubuntu)
 - [Quick Installation on CentOS](https://github.com/Codiad/Codiad/wiki/Quick-install-on-CentOS)
+- [[Quick installation using Docker]]
 
 ### General Installation Guide
 
