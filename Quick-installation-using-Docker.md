@@ -6,3 +6,5 @@ Once you've installed [Docker](http://docker.com/), you can start *Codiad* using
     $ docker run -p 8080:80 wernight/codiad
 
 And open your browser at `http://localhost:8080`. See that image's README for further details and data persistence.
+
+_Note: This docker image is maintained by third party and does not represent any official Codiad release._
