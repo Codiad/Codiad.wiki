@@ -7,4 +7,4 @@ Once you've installed [Docker](http://docker.com/), you can start *Codiad* using
 
 And open your browser at `http://localhost:8080`. See that image's README for further details and data persistence.
 
-_Note: This docker image is maintained by third party and does not represent any official Codiad release._
+_Note: This docker image is maintained by third party and does not represent any official release from the Codiad team._
