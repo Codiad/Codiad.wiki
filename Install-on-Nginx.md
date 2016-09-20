@@ -4,6 +4,7 @@ This tutorial should demonstrate how to setup Codiad on a Nginx based system. De
 
 - Simply place the contents of the system in a web accessible folder
 - Ensure that the system has write capabilities according to mentioned files and folders
+- Ensure that php is setup correctly
 
 ### Nginx
 
@@ -45,12 +46,14 @@ server {
 	
 		# With php5-cgi alone:
 		fastcgi_pass 127.0.0.1:9000;
-		# With php5-fpm:
+		# With php5-fpm (or php7-fpm, ie on Ubuntu 16.04):
 		#fastcgi_pass unix:/var/run/php5-fpm.sock;
 		fastcgi_index index.php;
 		include fastcgi_params;
 	}
 }
 ```
-
+### Troubleshooting
+- 502 error likely means php is not setup correctly
+ 
 Open your installation with http://your-ip-adress/ and finish the installation. 
