@@ -17,13 +17,13 @@ Manage the lifecycle of Editor instances
 ### Methods:
 
 
--  **[getSettings](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L53)**
+-  **[getSettings](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L53)**
 
 
    Retrieve editor settings from localStorage
 
 
--  **[addInstance](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L86)**
+-  **[addInstance](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L86)**
 
 
    Create a new editor instance attached to given session
@@ -41,13 +41,13 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[exterminate](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L114)**
+-  **[exterminate](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L114)**
 
 
    Remove all Editor instances and clean up the DOM
 
 
--  **[removeSession](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L129)**
+-  **[removeSession](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L129)**
 
 
    Detach EditSession session from all Editor instances replacing
@@ -55,7 +55,7 @@ Manage the lifecycle of Editor instances
    them with replacementSession
 
 
--  **[forEach](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L149)**
+-  **[forEach](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L149)**
 
 
    Convenience function to iterate over Editor instances
@@ -73,7 +73,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[getActive](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L164)**
+-  **[getActive](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L164)**
 
 
    Get the currently active Editor instance
@@ -83,7 +83,7 @@ Manage the lifecycle of Editor instances
    editor pane user is currently working on.
 
 
--  **[setActive](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L177)**
+-  **[setActive](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L177)**
 
 
    Set an editor instance as active
@@ -101,7 +101,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[setSession](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L193)**
+-  **[setSession](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L193)**
 
 
    Change the EditSession of Editor instance
@@ -121,7 +121,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[selectMode](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L211)**
+-  **[selectMode](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L211)**
 
 
    Select file mode by extension
@@ -139,7 +139,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[setMode](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L252)**
+-  **[setMode](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L252)**
 
 
    Set the editor mode
@@ -159,7 +159,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[setTheme](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L290)**
+-  **[setTheme](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L290)**
 
 
    Set the editor theme
@@ -185,7 +185,7 @@ Manage the lifecycle of Editor instances
    **TODO** :  Provide support for custom themes
 
 
--  **[setContent](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L317)**
+-  **[setContent](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L317)**
 
 
    Set contents of the editor
@@ -205,7 +205,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[setFontSize](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L336)**
+-  **[setFontSize](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L336)**
 
 
    Set Font Size
@@ -231,7 +231,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[setHighlightLine](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L361)**
+-  **[setHighlightLine](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L361)**
 
 
    Enable/disable Highlighting of active line
@@ -253,7 +253,7 @@ Manage the lifecycle of Editor instances
    applied to all editors )
 
 
--  **[setPrintMargin](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L384)**
+-  **[setPrintMargin](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L384)**
 
 
    Show/Hide print margin indicator
@@ -273,7 +273,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[setIndentGuides](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L407)**
+-  **[setIndentGuides](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L407)**
 
 
    Show/Hide indent guides
@@ -293,7 +293,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[setCodeFolding](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L430)**
+-  **[setCodeFolding](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L430)**
 
 
    Enable/Disable Code Folding
@@ -313,7 +313,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[setWrapMode](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L450)**
+-  **[setWrapMode](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L450)**
 
 
    Enable/Disable Line Wrapping
@@ -333,7 +333,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[getContent](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L471)**
+-  **[getContent](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L471)**
 
 
    Get content from editor
@@ -351,7 +351,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[resize](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L491)**
+-  **[resize](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L491)**
 
 
    Resize the editor - Trigger the editor to readjust its layout
@@ -371,7 +371,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[changeListener](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L507)**
+-  **[changeListener](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L507)**
 
 
    Mark the instance as changed (in the user interface)
@@ -391,7 +391,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[getSelectedText](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L523)**
+-  **[getSelectedText](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L523)**
 
 
    Get Selected Text
@@ -409,7 +409,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[insertText](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L539)**
+-  **[insertText](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L539)**
 
 
    Insert text
@@ -429,7 +429,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[gotoLine](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L555)**
+-  **[gotoLine](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L555)**
 
 
    Move the cursor to a particular line
@@ -449,7 +449,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[focus](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L570)**
+-  **[focus](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L570)**
 
 
    Focus an editor
@@ -467,7 +467,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[cursorTracking](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L586)**
+-  **[cursorTracking](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L586)**
 
 
    Setup Cursor Tracking
@@ -485,7 +485,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[bindKeys](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L609)**
+-  **[bindKeys](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L609)**
 
 
    Setup Key bindings
@@ -503,7 +503,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[openSearch](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L670)**
+-  **[openSearch](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L670)**
 
 
    Present the Search (Find + Replace) dialog box
@@ -521,7 +521,7 @@ Manage the lifecycle of Editor instances
    </table>
 
 
--  **[search](https://github.com/Fluidbyte/Codiad/blob/master/components/editor/init.js#L691)**
+-  **[search](https://github.com/Codiad/Codiad/blob/master/components/editor/init.js#L691)**
 
 
    Perform Search (Find + Replace) operation
