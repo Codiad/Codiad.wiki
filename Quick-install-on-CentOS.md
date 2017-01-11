@@ -4,6 +4,7 @@ This tutorial should demonstrate how to setup Codiad on a CentOS based system. D
 
     sudo yum install httpd
     sudo yum install php
+    sudo yum install php-mbstring
 
     sudo systemctl start httpd.service
     sudo systemctl enable httpd.service
