@@ -7,24 +7,21 @@ This tutorial should demonstrate how to setup Codiad on an Apache based system. 
 
 ### Apache 2 
 
-Open your configuration file, normally located at ```/etc/apache2/sites-available/default```
+Open your configuration file, normally located at ```/etc/apache2/sites-available/000-default.conf```
 
 ```
 <VirtualHost *:80>
-        DocumentRoot /var/www
+        DocumentRoot /var/www/
         <Directory />
-                Options -Indexes FollowSymLinks MultiViews
+                Options FollowSymLinks
+                AllowOverride None
         </Directory>
-        
-        # If you want to disable php execution in your workspace, remove the comments
-        #<DirectoryMatch "^.+/workspace">
-        #        AllowOverride None
-        #        Options -Execcgi -Indexes -FollowSymLinks -MultiViews
-        #        RemoveHandler .php .phtml .php3 .php4 .php5 .cgi .htaccess
-        #        Addhandler text/plain .php .phtml .php3 .php4 .php5 .cgi .htaccess
-        #        php_admin_flag engine off
-        #        Deny from all
-        #</DirectoryMatch>
+        <Directory /var/www/>
+                Options Indexes FollowSymLinks MultiViews
+                AllowOverride None
+                Order allow,deny
+                allow from all
+        </Directory>
 </VirtualHost>
 ```
 
