@@ -8,10 +8,10 @@ This tutorial should demonstrate how to setup Codiad on a Nginx based system. De
 
 ### Nginx
 
-The following nginx configuration file might not follow all the nginx best practices, but can be a good starting point to set up a Codiad instance. Copy it in ```/etc/nginx/site-available``` and symlink it from ```/etc/nginx/site-enabled``` to enable it:
+The following nginx configuration file might not follow all the nginx best practices, but can be a good starting point to set up a Codiad instance. Copy it in ```/etc/nginx/sites-available``` and symlink it from ```/etc/nginx/sites-enabled``` to enable it:
 ```
-cd /etc/nginx/site-enabled
-ln -s /etc/nginx/site-available .
+cd /etc/nginx/sites-enabled
+ln -s /etc/nginx/sites-available .
 ```
 Finally restart your nginx server, usually with ```sudo service nginx restart```.
 ```nginx
