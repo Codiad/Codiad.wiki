@@ -4,6 +4,12 @@ Controls all actions with the file system and file manager dialog
 
 ## Methods:
 
+**Pending Changes to Documentation**
+
+    All underscores in function names are replaced by generic java naming convention.
+
+Eg: filemanager.get_type({path}) becomes filemanager.getType({path})
+
 **init**
 
     filemanager.init()
