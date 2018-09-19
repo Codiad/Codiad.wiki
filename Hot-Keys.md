@@ -14,6 +14,8 @@ Ctrl/CMND may need to be interchanged depending on your system configuration.
 * `CTRL+D` - Delete current line(s)
 * `CTRL+P` - Find matching element [{()}]
 * `CTRL+L` - Go To Line
+* `CTRL+[` - Decrease current line(s) indent
+* `CTRL+]` - Increase current line(s) indent
 * `CTRL+Up-Arrow` - Move up editor in active list
 * `CTRL+Down-Arrow` - Move down editor in active list
 * `ALT+Up-Arrow` - Move current line(s) up
